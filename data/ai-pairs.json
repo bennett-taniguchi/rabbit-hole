@@ -1,0 +1,6624 @@
+{
+ "recipes": [
+  [
+   "line",
+   "jedi",
+   "lightsaber"
+  ],
+  [
+   "turtle",
+   "house",
+   "shell"
+  ],
+  [
+   "soup",
+   "yoda",
+   "grogu"
+  ],
+  [
+   "king",
+   "gorilla",
+   "king-kong"
+  ],
+  [
+   "clone",
+   "tokyo-tower",
+   "eiffel-tower"
+  ],
+  [
+   "mask",
+   "shuriken",
+   "ninja"
+  ],
+  [
+   "rat",
+   "hollywood-sign",
+   "ratatouille"
+  ],
+  [
+   "school",
+   "quidditch",
+   "hogwarts"
+  ],
+  [
+   "plumber",
+   "wario",
+   "mario"
+  ],
+  [
+   "frog",
+   "shell",
+   "turtle"
+  ],
+  [
+   "triangle",
+   "video-game",
+   "triforce"
+  ],
+  [
+   "crown",
+   "princess-zelda",
+   "princess"
+  ],
+  [
+   "dog",
+   "wall-sit",
+   "downward-dog"
+  ],
+  [
+   "jungle",
+   "mario",
+   "donkey-kong"
+  ],
+  [
+   "pyramids-of-giza",
+   "meowth",
+   "sphinx"
+  ],
+  [
+   "giant",
+   "metal",
+   "eiffel-tower"
+  ],
+  [
+   "charizard",
+   "mushroom-kingdom",
+   "bowser"
+  ],
+  [
+   "kung-fu",
+   "the-karate-kid",
+   "karate"
+  ],
+  [
+   "red",
+   "mountain",
+   "volcano"
+  ],
+  [
+   "green",
+   "purple",
+   "brown"
+  ],
+  [
+   "castle",
+   "super-mushroom",
+   "mushroom-kingdom"
+  ],
+  [
+   "shadow-clone-jutsu",
+   "toad",
+   "naruto"
+  ],
+  [
+   "circle",
+   "darth-vader",
+   "death-star"
+  ],
+  [
+   "circle",
+   "light",
+   "sun"
+  ],
+  [
+   "mushroom-kingdom",
+   "princess-zelda",
+   "princess-peach"
+  ],
+  [
+   "superhero",
+   "mount-rushmore",
+   "captain-america"
+  ],
+  [
+   "forest",
+   "naruto",
+   "hidden-leaf-village"
+  ],
+  [
+   "spaghetti",
+   "super-mushroom",
+   "mario"
+  ],
+  [
+   "pig",
+   "charmander",
+   "bacon"
+  ],
+  [
+   "circle",
+   "king",
+   "crown"
+  ],
+  [
+   "mount-rushmore",
+   "sharingan",
+   "hidden-leaf-village"
+  ],
+  [
+   "wizard",
+   "baby",
+   "harry-potter"
+  ],
+  [
+   "castle",
+   "hagrid",
+   "hogwarts"
+  ],
+  [
+   "knight",
+   "princess-zelda",
+   "link"
+  ],
+  [
+   "mushroom-kingdom",
+   "godzilla",
+   "bowser"
+  ],
+  [
+   "water",
+   "village",
+   "venice"
+  ],
+  [
+   "tiny",
+   "human",
+   "baby"
+  ],
+  [
+   "triangle",
+   "link",
+   "triforce"
+  ],
+  [
+   "human",
+   "egg",
+   "baby"
+  ],
+  [
+   "city",
+   "island",
+   "venice"
+  ],
+  [
+   "circle",
+   "ball",
+   "sphere"
+  ],
+  [
+   "running",
+   "chaos-emerald",
+   "sonic"
+  ],
+  [
+   "ramen",
+   "eiffel-tower",
+   "tokyo-tower"
+  ],
+  [
+   "video-game",
+   "master-sword",
+   "link"
+  ],
+  [
+   "plumber",
+   "princess-peach",
+   "mario"
+  ],
+  [
+   "volcano",
+   "corn",
+   "popcorn"
+  ],
+  [
+   "two",
+   "toast",
+   "sandwich"
+  ],
+  [
+   "leaf",
+   "plate",
+   "salad"
+  ],
+  [
+   "dinosaur",
+   "farm",
+   "chicken"
+  ],
+  [
+   "ramen",
+   "shuriken",
+   "naruto"
+  ],
+  [
+   "cow",
+   "fast-food-restaurant",
+   "hamburger"
+  ],
+  [
+   "blue",
+   "stone",
+   "gem"
+  ],
+  [
+   "yellow",
+   "jungle",
+   "banana"
+  ],
+  [
+   "human",
+   "master-sword",
+   "link"
+  ],
+  [
+   "snake",
+   "fruit",
+   "apple"
+  ],
+  [
+   "mountain",
+   "downward-dog",
+   "yoga"
+  ],
+  [
+   "egg",
+   "mario",
+   "yoshi"
+  ],
+  [
+   "gold",
+   "video-game",
+   "coin"
+  ],
+  [
+   "dinosaur",
+   "tokyo-tower",
+   "godzilla"
+  ],
+  [
+   "sword",
+   "luke-skywalker",
+   "lightsaber"
+  ],
+  [
+   "cold",
+   "ghost",
+   "dementor"
+  ],
+  [
+   "snake",
+   "sharingan",
+   "sasuke"
+  ],
+  [
+   "sphere",
+   "pikachu",
+   "poke-ball"
+  ],
+  [
+   "love",
+   "bowser",
+   "princess-peach"
+  ],
+  [
+   "pet",
+   "mushroom-kingdom",
+   "yoshi"
+  ],
+  [
+   "bread",
+   "charmander",
+   "toast"
+  ],
+  [
+   "kitchen",
+   "egg",
+   "fried-egg"
+  ],
+  [
+   "rasengan",
+   "thunderbolt",
+   "chidori"
+  ],
+  [
+   "star",
+   "naruto",
+   "shuriken"
+  ],
+  [
+   "karate",
+   "rocky",
+   "the-karate-kid"
+  ],
+  [
+   "fox",
+   "ramen",
+   "naruto"
+  ],
+  [
+   "school",
+   "pull-up",
+   "gym"
+  ],
+  [
+   "sweet",
+   "refrigerator",
+   "ice-cream"
+  ],
+  [
+   "spiral",
+   "kakashi",
+   "rasengan"
+  ],
+  [
+   "bird",
+   "book",
+   "owl"
+  ],
+  [
+   "sphere",
+   "chef",
+   "meatball"
+  ],
+  [
+   "line",
+   "four",
+   "square"
+  ],
+  [
+   "donkey-kong",
+   "millennium-falcon",
+   "chewbacca"
+  ],
+  [
+   "panda",
+   "the-karate-kid",
+   "kung-fu-panda"
+  ],
+  [
+   "king",
+   "house",
+   "castle"
+  ],
+  [
+   "superhero",
+   "metal",
+   "iron-man"
+  ],
+  [
+   "pig",
+   "volcano",
+   "bacon"
+  ],
+  [
+   "yoga",
+   "jedi",
+   "yoda"
+  ],
+  [
+   "tree",
+   "iron-man",
+   "groot"
+  ],
+  [
+   "ball",
+   "las-vegas",
+   "sphere"
+  ],
+  [
+   "shell",
+   "rainbow-road",
+   "koopa-shell"
+  ],
+  [
+   "moon",
+   "millennium-falcon",
+   "death-star"
+  ],
+  [
+   "sky",
+   "mjolnir",
+   "thor"
+  ],
+  [
+   "metal",
+   "bicep-curl",
+   "dumbbell"
+  ],
+  [
+   "tree",
+   "mushroom",
+   "forest"
+  ],
+  [
+   "fish",
+   "pikachu",
+   "magikarp"
+  ],
+  [
+   "magic",
+   "gem",
+   "chaos-emerald"
+  ],
+  [
+   "metal",
+   "thor",
+   "mjolnir"
+  ],
+  [
+   "bird",
+   "hogwarts",
+   "hedwig"
+  ],
+  [
+   "castle",
+   "sorting-hat",
+   "hogwarts"
+  ],
+  [
+   "water",
+   "gym",
+   "swimming"
+  ],
+  [
+   "sky",
+   "egg",
+   "bird"
+  ],
+  [
+   "star",
+   "hidden-leaf-village",
+   "shuriken"
+  ],
+  [
+   "mouse",
+   "kitchen",
+   "ratatouille"
+  ],
+  [
+   "gym",
+   "bicep-curl",
+   "weightlifting"
+  ],
+  [
+   "sphere",
+   "fire",
+   "sun"
+  ],
+  [
+   "mountain",
+   "gym",
+   "rock-climbing"
+  ],
+  [
+   "rat",
+   "tomato",
+   "ratatouille"
+  ],
+  [
+   "turtle",
+   "castle",
+   "bowser"
+  ],
+  [
+   "lion",
+   "pet",
+   "cat"
+  ],
+  [
+   "sword",
+   "video-game",
+   "master-sword"
+  ],
+  [
+   "kitchen",
+   "naruto",
+   "ramen"
+  ],
+  [
+   "giant",
+   "mountain",
+   "mount-everest"
+  ],
+  [
+   "book",
+   "sharingan",
+   "kakashi"
+  ],
+  [
+   "ancient",
+   "stone",
+   "stonehenge"
+  ],
+  [
+   "pig",
+   "house",
+   "farm"
+  ],
+  [
+   "r2-d2",
+   "wall-e",
+   "robot"
+  ],
+  [
+   "dragon",
+   "turtle",
+   "bowser"
+  ],
+  [
+   "human",
+   "shadow-clone-jutsu",
+   "clone"
+  ],
+  [
+   "plumber",
+   "mario",
+   "luigi"
+  ],
+  [
+   "ninja",
+   "shadow-clone-jutsu",
+   "naruto"
+  ],
+  [
+   "fast-food-restaurant",
+   "potato",
+   "french-fries"
+  ],
+  [
+   "house",
+   "refrigerator",
+   "kitchen"
+  ],
+  [
+   "moon",
+   "cycling",
+   "e-t"
+  ],
+  [
+   "crown",
+   "super-mushroom",
+   "princess-peach"
+  ],
+  [
+   "cat",
+   "pikachu",
+   "meowth"
+  ],
+  [
+   "ghost",
+   "music",
+   "coco"
+  ],
+  [
+   "ninja",
+   "thunderbolt",
+   "chidori"
+  ],
+  [
+   "human",
+   "yoda",
+   "luke-skywalker"
+  ],
+  [
+   "gem",
+   "sonic",
+   "chaos-emerald"
+  ],
+  [
+   "wood",
+   "hulk",
+   "groot"
+  ],
+  [
+   "sword",
+   "shuriken",
+   "ninja"
+  ],
+  [
+   "leaf",
+   "kakashi",
+   "hidden-leaf-village"
+  ],
+  [
+   "pet",
+   "swimming",
+   "fish"
+  ],
+  [
+   "stone",
+   "boxing",
+   "rocky"
+  ],
+  [
+   "six",
+   "box",
+   "cube"
+  ],
+  [
+   "bird",
+   "jurassic-park",
+   "dinosaur"
+  ],
+  [
+   "circle",
+   "video-game",
+   "pac-man"
+  ],
+  [
+   "earth",
+   "darkness",
+   "underground"
+  ],
+  [
+   "pet",
+   "black-panther",
+   "cat"
+  ],
+  [
+   "crown",
+   "honey",
+   "bee"
+  ],
+  [
+   "sweet",
+   "gold",
+   "honey"
+  ],
+  [
+   "bird",
+   "forest",
+   "owl"
+  ],
+  [
+   "sphere",
+   "stormtrooper",
+   "death-star"
+  ],
+  [
+   "mario",
+   "king-kong",
+   "donkey-kong"
+  ],
+  [
+   "ship",
+   "chewbacca",
+   "millennium-falcon"
+  ],
+  [
+   "chef",
+   "eiffel-tower",
+   "ratatouille"
+  ],
+  [
+   "pancake",
+   "shrek",
+   "waffle"
+  ],
+  [
+   "square",
+   "wood",
+   "plank"
+  ],
+  [
+   "ball",
+   "tea",
+   "bubble-tea"
+  ],
+  [
+   "pirate",
+   "wood",
+   "plank"
+  ],
+  [
+   "mask",
+   "chidori",
+   "kakashi"
+  ],
+  [
+   "cow",
+   "volcano",
+   "steak"
+  ],
+  [
+   "plumber",
+   "warp-pipe",
+   "mario"
+  ],
+  [
+   "crown",
+   "mushroom-kingdom",
+   "princess-peach"
+  ],
+  [
+   "corn",
+   "lightsaber",
+   "popcorn"
+  ],
+  [
+   "shield",
+   "sharingan",
+   "susanoo"
+  ],
+  [
+   "red",
+   "sweet",
+   "strawberry"
+  ],
+  [
+   "sphere",
+   "rice",
+   "onigiri"
+  ],
+  [
+   "yellow",
+   "video-game",
+   "pac-man"
+  ],
+  [
+   "clone",
+   "rasengan",
+   "naruto"
+  ],
+  [
+   "magic",
+   "wizard",
+   "wand"
+  ],
+  [
+   "dinosaur",
+   "mount-fuji",
+   "godzilla"
+  ],
+  [
+   "alien",
+   "tree",
+   "groot"
+  ],
+  [
+   "wizard",
+   "sorting-hat",
+   "harry-potter"
+  ],
+  [
+   "mushroom-kingdom",
+   "ghostbusters",
+   "luigi"
+  ],
+  [
+   "cat",
+   "the-lion-king",
+   "lion"
+  ],
+  [
+   "sun",
+   "metal",
+   "gold"
+  ],
+  [
+   "sword",
+   "pirates-of-the-caribbean",
+   "pirate"
+  ],
+  [
+   "mount-everest",
+   "jumping-jacks",
+   "mountain-climbers"
+  ],
+  [
+   "warp-pipe",
+   "princess-zelda",
+   "princess-peach"
+  ],
+  [
+   "wizard",
+   "wood",
+   "wand"
+  ],
+  [
+   "shell",
+   "corn",
+   "taco"
+  ],
+  [
+   "superhero",
+   "mjolnir",
+   "thor"
+  ],
+  [
+   "strong",
+   "gym",
+   "weightlifting"
+  ],
+  [
+   "alien",
+   "cycling",
+   "e-t"
+  ],
+  [
+   "village",
+   "sakura-haruno",
+   "hidden-leaf-village"
+  ],
+  [
+   "nine",
+   "pet",
+   "cat"
+  ],
+  [
+   "wood",
+   "downward-dog",
+   "plank"
+  ],
+  [
+   "milk",
+   "bench-press",
+   "protein-shake"
+  ],
+  [
+   "spiral",
+   "hidden-leaf-village",
+   "rasengan"
+  ],
+  [
+   "thunderbolt",
+   "hogwarts",
+   "harry-potter"
+  ],
+  [
+   "brown",
+   "panda",
+   "bear"
+  ],
+  [
+   "black",
+   "evil",
+   "darkness"
+  ],
+  [
+   "gorilla",
+   "crown",
+   "king-kong"
+  ],
+  [
+   "shell",
+   "bowser",
+   "koopa-shell"
+  ],
+  [
+   "superhero",
+   "bone",
+   "wolverine"
+  ],
+  [
+   "pet",
+   "box",
+   "cat"
+  ],
+  [
+   "dragon",
+   "fish",
+   "gyarados"
+  ],
+  [
+   "fox",
+   "shadow-clone-jutsu",
+   "naruto"
+  ],
+  [
+   "sit-up",
+   "hidden-leaf-village",
+   "rock-lee"
+  ],
+  [
+   "mask",
+   "the-force",
+   "darth-vader"
+  ],
+  [
+   "easter-island-heads",
+   "captain-america",
+   "mount-rushmore"
+  ],
+  [
+   "shield",
+   "bowser",
+   "koopa-shell"
+  ],
+  [
+   "bone",
+   "jurassic-park",
+   "dinosaur"
+  ],
+  [
+   "electricity",
+   "bird",
+   "chidori"
+  ],
+  [
+   "eye",
+   "shuriken",
+   "sharingan"
+  ],
+  [
+   "human",
+   "web",
+   "spider-man"
+  ],
+  [
+   "owl",
+   "hogwarts",
+   "hedwig"
+  ],
+  [
+   "burj-khalifa",
+   "donkey-kong",
+   "king-kong"
+  ],
+  [
+   "house",
+   "koopa-shell",
+   "turtle"
+  ],
+  [
+   "moon",
+   "rocket",
+   "space"
+  ],
+  [
+   "princess",
+   "mario",
+   "princess-peach"
+  ],
+  [
+   "star",
+   "fire-flower",
+   "super-star"
+  ],
+  [
+   "rat",
+   "kitchen",
+   "ratatouille"
+  ],
+  [
+   "thunderbolt",
+   "mjolnir",
+   "thor"
+  ],
+  [
+   "northern-lights",
+   "mjolnir",
+   "thor"
+  ],
+  [
+   "square",
+   "box",
+   "cube"
+  ],
+  [
+   "space",
+   "sun",
+   "star"
+  ],
+  [
+   "video-game",
+   "super-mushroom",
+   "mario"
+  ],
+  [
+   "lion",
+   "music",
+   "the-lion-king"
+  ],
+  [
+   "star",
+   "superhero",
+   "captain-america"
+  ],
+  [
+   "princess",
+   "gold",
+   "crown"
+  ],
+  [
+   "ancient",
+   "egg",
+   "dinosaur"
+  ],
+  [
+   "hat",
+   "princess-peach",
+   "crown"
+  ],
+  [
+   "school",
+   "harry-potter",
+   "hogwarts"
+  ],
+  [
+   "red",
+   "dog",
+   "fox"
+  ],
+  [
+   "six",
+   "thanos",
+   "infinity-gauntlet"
+  ],
+  [
+   "protein-shake",
+   "magikarp",
+   "gyarados"
+  ],
+  [
+   "leaf",
+   "bubble-tea",
+   "tea"
+  ],
+  [
+   "rainbow-road",
+   "king-kong",
+   "donkey-kong"
+  ],
+  [
+   "crown",
+   "black-panther",
+   "king"
+  ],
+  [
+   "ball",
+   "darth-vader",
+   "death-star"
+  ],
+  [
+   "hot-sauce",
+   "super-mushroom",
+   "fire-flower"
+  ],
+  [
+   "plumber",
+   "hat",
+   "mario"
+  ],
+  [
+   "circle",
+   "earth",
+   "sphere"
+  ],
+  [
+   "love",
+   "sakura-haruno",
+   "sasuke"
+  ],
+  [
+   "wizard",
+   "the-force",
+   "jedi"
+  ],
+  [
+   "fire",
+   "video-game",
+   "fire-flower"
+  ],
+  [
+   "sweet",
+   "cold",
+   "ice-cream"
+  ],
+  [
+   "tiny",
+   "rat",
+   "mouse"
+  ],
+  [
+   "dinosaur",
+   "princess-peach",
+   "yoshi"
+  ],
+  [
+   "castle",
+   "quidditch",
+   "hogwarts"
+  ],
+  [
+   "baby",
+   "love",
+   "cute"
+  ],
+  [
+   "clock",
+   "cars",
+   "back-to-the-future"
+  ],
+  [
+   "star",
+   "kunai",
+   "shuriken"
+  ],
+  [
+   "princess",
+   "warp-pipe",
+   "princess-peach"
+  ],
+  [
+   "gym",
+   "deadlift",
+   "weightlifting"
+  ],
+  [
+   "blue",
+   "wind",
+   "sky"
+  ],
+  [
+   "eight",
+   "eye",
+   "spider"
+  ],
+  [
+   "gorilla",
+   "godzilla",
+   "king-kong"
+  ],
+  [
+   "monkey",
+   "fruit",
+   "banana"
+  ],
+  [
+   "superhero",
+   "forest",
+   "groot"
+  ],
+  [
+   "milk",
+   "weightlifting",
+   "protein-shake"
+  ],
+  [
+   "giant",
+   "ancient",
+   "dinosaur"
+  ],
+  [
+   "star",
+   "fire",
+   "sun"
+  ],
+  [
+   "video-game",
+   "mushroom-kingdom",
+   "mario"
+  ],
+  [
+   "evil",
+   "ship",
+   "pirate"
+  ],
+  [
+   "niagara-falls",
+   "magikarp",
+   "gyarados"
+  ],
+  [
+   "human",
+   "nine-tailed-fox",
+   "naruto"
+  ],
+  [
+   "fish",
+   "onigiri",
+   "sushi"
+  ],
+  [
+   "ninja",
+   "nine-tailed-fox",
+   "naruto"
+  ],
+  [
+   "star",
+   "knight",
+   "jedi"
+  ],
+  [
+   "ocean",
+   "hammer",
+   "shark"
+  ],
+  [
+   "kitchen",
+   "master-chief",
+   "chef"
+  ],
+  [
+   "cow",
+   "plate",
+   "steak"
+  ],
+  [
+   "protein-shake",
+   "dumbbell",
+   "gym"
+  ],
+  [
+   "sword",
+   "chidori",
+   "sasuke"
+  ],
+  [
+   "space",
+   "area-51",
+   "alien"
+  ],
+  [
+   "rat",
+   "ash-ketchum",
+   "pikachu"
+  ],
+  [
+   "red",
+   "love",
+   "heart"
+  ],
+  [
+   "hot-sauce",
+   "mushroom-kingdom",
+   "fire-flower"
+  ],
+  [
+   "zombie",
+   "bomb",
+   "creeper"
+  ],
+  [
+   "plumber",
+   "coin",
+   "mario"
+  ],
+  [
+   "leaf",
+   "naruto",
+   "hidden-leaf-village"
+  ],
+  [
+   "turtle",
+   "mario",
+   "koopa-shell"
+  ],
+  [
+   "hat",
+   "wand",
+   "wizard"
+  ],
+  [
+   "dumpling",
+   "kung-fu",
+   "kung-fu-panda"
+  ],
+  [
+   "princess",
+   "triforce",
+   "princess-zelda"
+  ],
+  [
+   "ocean",
+   "jaws",
+   "shark"
+  ],
+  [
+   "strong",
+   "leaf",
+   "spinach"
+  ],
+  [
+   "green",
+   "shell",
+   "turtle"
+  ],
+  [
+   "fish",
+   "toy-story",
+   "finding-nemo"
+  ],
+  [
+   "pancake",
+   "tetris",
+   "waffle"
+  ],
+  [
+   "wizard",
+   "eye",
+   "doctor-strange"
+  ],
+  [
+   "triangle",
+   "magic",
+   "triforce"
+  ],
+  [
+   "gold",
+   "thanos",
+   "infinity-gauntlet"
+  ],
+  [
+   "fish",
+   "blood",
+   "shark"
+  ],
+  [
+   "pipe",
+   "super-mushroom",
+   "warp-pipe"
+  ],
+  [
+   "plumber",
+   "goomba",
+   "mario"
+  ],
+  [
+   "circle",
+   "easter-island-heads",
+   "stonehenge"
+  ],
+  [
+   "hollywood-sign",
+   "donkey-kong",
+   "king-kong"
+  ],
+  [
+   "corn",
+   "thunderbolt",
+   "popcorn"
+  ],
+  [
+   "dinosaur",
+   "french-fries",
+   "chicken-nugget"
+  ],
+  [
+   "human",
+   "super-mushroom",
+   "mario"
+  ],
+  [
+   "fire",
+   "underground",
+   "volcano"
+  ],
+  [
+   "magic",
+   "human",
+   "wizard"
+  ],
+  [
+   "magic",
+   "castle",
+   "hogwarts"
+  ],
+  [
+   "mouse",
+   "ash-ketchum",
+   "pikachu"
+  ],
+  [
+   "seven",
+   "sonic",
+   "chaos-emerald"
+  ],
+  [
+   "orange",
+   "blue",
+   "brown"
+  ],
+  [
+   "wizard",
+   "quidditch",
+   "harry-potter"
+  ],
+  [
+   "sky",
+   "jedi",
+   "luke-skywalker"
+  ],
+  [
+   "bear",
+   "karate",
+   "kung-fu-panda"
+  ],
+  [
+   "gym",
+   "milk",
+   "protein-shake"
+  ],
+  [
+   "pipe",
+   "video-game",
+   "mario"
+  ],
+  [
+   "tree",
+   "fruit",
+   "apple"
+  ],
+  [
+   "dinosaur",
+   "mario",
+   "yoshi"
+  ],
+  [
+   "strong",
+   "jungle",
+   "gorilla"
+  ],
+  [
+   "pig",
+   "triforce",
+   "ganon"
+  ],
+  [
+   "flower",
+   "mario",
+   "fire-flower"
+  ],
+  [
+   "brown",
+   "circle",
+   "cookie"
+  ],
+  [
+   "shell",
+   "guacamole",
+   "taco"
+  ],
+  [
+   "warp-pipe",
+   "ghostbusters",
+   "luigi"
+  ],
+  [
+   "super-star",
+   "darth-vader",
+   "death-star"
+  ],
+  [
+   "giant",
+   "cat",
+   "lion"
+  ],
+  [
+   "gold",
+   "quidditch",
+   "golden-snitch"
+  ],
+  [
+   "pig",
+   "cow",
+   "farm"
+  ],
+  [
+   "city",
+   "leaf",
+   "hidden-leaf-village"
+  ],
+  [
+   "alien",
+   "infinity-gauntlet",
+   "thanos"
+  ],
+  [
+   "pipe",
+   "mushroom-kingdom",
+   "warp-pipe"
+  ],
+  [
+   "turtle",
+   "bone",
+   "shell"
+  ],
+  [
+   "fast-food-restaurant",
+   "leaf",
+   "salad"
+  ],
+  [
+   "ice",
+   "castle",
+   "frozen"
+  ],
+  [
+   "earth",
+   "tree",
+   "forest"
+  ],
+  [
+   "giant",
+   "bone",
+   "dinosaur"
+  ],
+  [
+   "wand",
+   "hedwig",
+   "harry-potter"
+  ],
+  [
+   "mask",
+   "death-star",
+   "darth-vader"
+  ],
+  [
+   "bee",
+   "flower",
+   "honey"
+  ],
+  [
+   "island",
+   "stonehenge",
+   "easter-island-heads"
+  ],
+  [
+   "lion",
+   "mount-rushmore",
+   "sphinx"
+  ],
+  [
+   "hat",
+   "warp-pipe",
+   "mario"
+  ],
+  [
+   "dinosaur",
+   "hollywood-sign",
+   "jurassic-park"
+  ],
+  [
+   "red",
+   "ball",
+   "poke-ball"
+  ],
+  [
+   "chef",
+   "house",
+   "kitchen"
+  ],
+  [
+   "house",
+   "bench-press",
+   "gym"
+  ],
+  [
+   "bomb",
+   "steve",
+   "creeper"
+  ],
+  [
+   "superhero",
+   "thunderbolt",
+   "thor"
+  ],
+  [
+   "video-game",
+   "banana",
+   "donkey-kong"
+  ],
+  [
+   "six",
+   "stone",
+   "infinity-gauntlet"
+  ],
+  [
+   "house",
+   "weightlifting",
+   "gym"
+  ],
+  [
+   "water",
+   "pet",
+   "fish"
+  ],
+  [
+   "flower",
+   "downward-dog",
+   "yoga"
+  ],
+  [
+   "gorilla",
+   "super-mushroom",
+   "donkey-kong"
+  ],
+  [
+   "dinosaur",
+   "warp-pipe",
+   "yoshi"
+  ],
+  [
+   "wood",
+   "ice-cream",
+   "popsicle"
+  ],
+  [
+   "wizard",
+   "wand",
+   "magic"
+  ],
+  [
+   "castle",
+   "wand",
+   "hogwarts"
+  ],
+  [
+   "flower",
+   "kakashi",
+   "sakura-haruno"
+  ],
+  [
+   "egg",
+   "web",
+   "spider"
+  ],
+  [
+   "kung-fu",
+   "naruto",
+   "rock-lee"
+  ],
+  [
+   "tiny",
+   "web",
+   "spider"
+  ],
+  [
+   "star",
+   "sphere",
+   "sun"
+  ],
+  [
+   "stone",
+   "thanos",
+   "infinity-gauntlet"
+  ],
+  [
+   "yellow",
+   "plumber",
+   "wario"
+  ],
+  [
+   "wizard",
+   "big-ben",
+   "harry-potter"
+  ],
+  [
+   "superhero",
+   "jungle",
+   "black-panther"
+  ],
+  [
+   "superhero",
+   "hammer",
+   "thor"
+  ],
+  [
+   "book",
+   "golden-snitch",
+   "harry-potter"
+  ],
+  [
+   "rocket",
+   "cheese",
+   "moon"
+  ],
+  [
+   "harry-potter",
+   "the-wizard-of-oz",
+   "wizard"
+  ],
+  [
+   "fire",
+   "snake",
+   "dragon"
+  ],
+  [
+   "pirate",
+   "hollywood-sign",
+   "pirates-of-the-caribbean"
+  ],
+  [
+   "moon",
+   "stormtrooper",
+   "death-star"
+  ],
+  [
+   "blood",
+   "jaws",
+   "shark"
+  ],
+  [
+   "magic",
+   "owl",
+   "hedwig"
+  ],
+  [
+   "city",
+   "naruto",
+   "hidden-leaf-village"
+  ],
+  [
+   "human",
+   "pirates-of-the-caribbean",
+   "pirate"
+  ],
+  [
+   "circle",
+   "fire",
+   "sun"
+  ],
+  [
+   "bread",
+   "downward-dog",
+   "pretzel"
+  ],
+  [
+   "orange",
+   "sour",
+   "lemon"
+  ],
+  [
+   "plumber",
+   "flower",
+   "fire-flower"
+  ],
+  [
+   "clone",
+   "jurassic-park",
+   "dinosaur"
+  ],
+  [
+   "pet",
+   "mario",
+   "yoshi"
+  ],
+  [
+   "gorilla",
+   "mushroom-kingdom",
+   "donkey-kong"
+  ],
+  [
+   "superhero",
+   "steve",
+   "captain-america"
+  ],
+  [
+   "strong",
+   "panda",
+   "kung-fu-panda"
+  ],
+  [
+   "ghost",
+   "koopa-shell",
+   "boo"
+  ],
+  [
+   "ninja",
+   "metal",
+   "shuriken"
+  ],
+  [
+   "wood",
+   "lemon",
+   "tree"
+  ],
+  [
+   "blue",
+   "water",
+   "ocean"
+  ],
+  [
+   "chef",
+   "avocado",
+   "guacamole"
+  ],
+  [
+   "pet",
+   "voldemort",
+   "snake"
+  ],
+  [
+   "kung-fu",
+   "hidden-leaf-village",
+   "rock-lee"
+  ],
+  [
+   "sphere",
+   "sour",
+   "lemon"
+  ],
+  [
+   "heart",
+   "fruit",
+   "strawberry"
+  ],
+  [
+   "glass",
+   "mayonnaise",
+   "jar"
+  ],
+  [
+   "hollywood-sign",
+   "karate",
+   "the-karate-kid"
+  ],
+  [
+   "pink",
+   "crown",
+   "princess-peach"
+  ],
+  [
+   "human",
+   "shuriken",
+   "ninja"
+  ],
+  [
+   "circle",
+   "big-ben",
+   "clock"
+  ],
+  [
+   "wizard",
+   "hollywood-sign",
+   "the-wizard-of-oz"
+  ],
+  [
+   "spider",
+   "mask",
+   "spider-man"
+  ],
+  [
+   "ice",
+   "owl",
+   "hedwig"
+  ],
+  [
+   "superhero",
+   "sword",
+   "deadpool"
+  ],
+  [
+   "dinosaur",
+   "jungle",
+   "jurassic-park"
+  ],
+  [
+   "rat",
+   "soup",
+   "ratatouille"
+  ],
+  [
+   "red",
+   "water",
+   "blood"
+  ],
+  [
+   "school",
+   "dumbledore",
+   "hogwarts"
+  ],
+  [
+   "wood",
+   "fire-flower",
+   "fire"
+  ],
+  [
+   "princess-peach",
+   "princess-zelda",
+   "princess"
+  ],
+  [
+   "fire",
+   "spicy",
+   "hot-sauce"
+  ],
+  [
+   "pet",
+   "shell",
+   "turtle"
+  ],
+  [
+   "fire",
+   "mountain",
+   "volcano"
+  ],
+  [
+   "star",
+   "rocket",
+   "space"
+  ],
+  [
+   "mountain",
+   "jumping-jacks",
+   "mountain-climbers"
+  ],
+  [
+   "village",
+   "leaf",
+   "hidden-leaf-village"
+  ],
+  [
+   "farm",
+   "popcorn",
+   "corn"
+  ],
+  [
+   "castle",
+   "warp-pipe",
+   "mushroom-kingdom"
+  ],
+  [
+   "circle",
+   "death-star",
+   "sphere"
+  ],
+  [
+   "pet",
+   "downward-dog",
+   "dog"
+  ],
+  [
+   "magic",
+   "school",
+   "hogwarts"
+  ],
+  [
+   "human",
+   "cat",
+   "pet"
+  ],
+  [
+   "spaghetti",
+   "warp-pipe",
+   "mario"
+  ],
+  [
+   "sphere",
+   "shadow-clone-jutsu",
+   "rasengan"
+  ],
+  [
+   "white",
+   "water",
+   "milk"
+  ],
+  [
+   "eye",
+   "itachi",
+   "sharingan"
+  ],
+  [
+   "strong",
+   "superhero",
+   "hulk"
+  ],
+  [
+   "princess",
+   "ganon",
+   "princess-zelda"
+  ],
+  [
+   "circle",
+   "stone",
+   "stonehenge"
+  ],
+  [
+   "earth",
+   "robot",
+   "wall-e"
+  ],
+  [
+   "dog",
+   "ketchup",
+   "hot-dog"
+  ],
+  [
+   "bird",
+   "fast-food-restaurant",
+   "chicken"
+  ],
+  [
+   "evil",
+   "pig",
+   "ganon"
+  ],
+  [
+   "video-game",
+   "chaos-emerald",
+   "sonic"
+  ],
+  [
+   "robot",
+   "video-game",
+   "mega-man"
+  ],
+  [
+   "plumber",
+   "fire-flower",
+   "mario"
+  ],
+  [
+   "pirate",
+   "gym",
+   "plank"
+  ],
+  [
+   "earth",
+   "rocket",
+   "space"
+  ],
+  [
+   "fire",
+   "ice",
+   "water"
+  ],
+  [
+   "dog",
+   "handstand",
+   "downward-dog"
+  ],
+  [
+   "glass",
+   "lemon",
+   "lemonade"
+  ],
+  [
+   "sasuke",
+   "thunderbolt",
+   "chidori"
+  ],
+  [
+   "triangle",
+   "sushi",
+   "onigiri"
+  ],
+  [
+   "egg",
+   "charizard",
+   "charmander"
+  ],
+  [
+   "spiral",
+   "spider",
+   "web"
+  ],
+  [
+   "plumber",
+   "superhero",
+   "mario"
+  ],
+  [
+   "one",
+   "five",
+   "six"
+  ],
+  [
+   "milk",
+   "frozen",
+   "ice-cream"
+  ],
+  [
+   "hat",
+   "harry-potter",
+   "sorting-hat"
+  ],
+  [
+   "human",
+   "lion",
+   "sphinx"
+  ],
+  [
+   "deadlift",
+   "hidden-leaf-village",
+   "rock-lee"
+  ],
+  [
+   "sit-up",
+   "rocky",
+   "boxing"
+  ],
+  [
+   "green",
+   "superhero",
+   "hulk"
+  ],
+  [
+   "line",
+   "downward-dog",
+   "plank"
+  ],
+  [
+   "square",
+   "six",
+   "cube"
+  ],
+  [
+   "sky",
+   "house",
+   "up"
+  ],
+  [
+   "three",
+   "princess-zelda",
+   "triforce"
+  ],
+  [
+   "dog",
+   "sun",
+   "hot-dog"
+  ],
+  [
+   "sweet",
+   "flower",
+   "honey"
+  ],
+  [
+   "castle",
+   "school",
+   "hogwarts"
+  ],
+  [
+   "sun",
+   "bread",
+   "toast"
+  ],
+  [
+   "sky",
+   "spaghetti",
+   "cloudy-with-a-chance-of-meatballs"
+  ],
+  [
+   "sword",
+   "stone",
+   "master-sword"
+  ],
+  [
+   "dragon",
+   "koopa-shell",
+   "bowser"
+  ],
+  [
+   "mountain",
+   "island",
+   "volcano"
+  ],
+  [
+   "yellow",
+   "purple",
+   "brown"
+  ],
+  [
+   "city",
+   "flower",
+   "park"
+  ],
+  [
+   "baby",
+   "charizard",
+   "charmander"
+  ],
+  [
+   "pig",
+   "kitchen",
+   "bacon"
+  ],
+  [
+   "cube",
+   "pancake",
+   "waffle"
+  ],
+  [
+   "lightsaber",
+   "harry-potter",
+   "wand"
+  ],
+  [
+   "wand",
+   "golden-snitch",
+   "harry-potter"
+  ],
+  [
+   "ninja",
+   "chidori",
+   "sasuke"
+  ],
+  [
+   "nine",
+   "ramen",
+   "naruto"
+  ],
+  [
+   "house",
+   "pipe",
+   "plumber"
+  ],
+  [
+   "donkey-kong",
+   "jurassic-park",
+   "king-kong"
+  ],
+  [
+   "gorilla",
+   "music",
+   "donkey-kong"
+  ],
+  [
+   "ball",
+   "jiraiya",
+   "rasengan"
+  ],
+  [
+   "baby",
+   "jedi",
+   "grogu"
+  ],
+  [
+   "protein-shake",
+   "thunderbolt",
+   "energy-drink"
+  ],
+  [
+   "mount-rushmore",
+   "shadow-clone-jutsu",
+   "hidden-leaf-village"
+  ],
+  [
+   "shield",
+   "master-sword",
+   "link"
+  ],
+  [
+   "ninja",
+   "forest",
+   "hidden-leaf-village"
+  ],
+  [
+   "love",
+   "princess-zelda",
+   "link"
+  ],
+  [
+   "monkey",
+   "city",
+   "king-kong"
+  ],
+  [
+   "turtle",
+   "ganon",
+   "bowser"
+  ],
+  [
+   "gorilla",
+   "yoshi",
+   "donkey-kong"
+  ],
+  [
+   "cat",
+   "jungle",
+   "lion"
+  ],
+  [
+   "electricity",
+   "superhero",
+   "thor"
+  ],
+  [
+   "sun",
+   "mustard",
+   "yellow"
+  ],
+  [
+   "strong",
+   "monkey",
+   "gorilla"
+  ],
+  [
+   "tiny",
+   "lion",
+   "cat"
+  ],
+  [
+   "blood",
+   "strawberry",
+   "red"
+  ],
+  [
+   "tree",
+   "guacamole",
+   "avocado"
+  ],
+  [
+   "village",
+   "nine-tailed-fox",
+   "hidden-leaf-village"
+  ],
+  [
+   "hammer",
+   "thunderbolt",
+   "thor"
+  ],
+  [
+   "flower",
+   "naruto",
+   "sakura-haruno"
+  ],
+  [
+   "shell",
+   "sandwich",
+   "taco"
+  ],
+  [
+   "triangle",
+   "master-sword",
+   "triforce"
+  ],
+  [
+   "princess",
+   "link",
+   "princess-zelda"
+  ],
+  [
+   "jungle",
+   "fruit",
+   "banana"
+  ],
+  [
+   "volcano",
+   "bread",
+   "toast"
+  ],
+  [
+   "ball",
+   "steak",
+   "meatball"
+  ],
+  [
+   "dinosaur",
+   "pet",
+   "yoshi"
+  ],
+  [
+   "ancient",
+   "gorilla",
+   "king-kong"
+  ],
+  [
+   "dinosaur",
+   "leaf",
+   "bulbasaur"
+  ],
+  [
+   "heart",
+   "taj-mahal",
+   "love"
+  ],
+  [
+   "mask",
+   "naruto",
+   "kakashi"
+  ],
+  [
+   "video-game",
+   "tails",
+   "sonic"
+  ],
+  [
+   "alien",
+   "lightsaber",
+   "yoda"
+  ],
+  [
+   "glass",
+   "jelly",
+   "jar"
+  ],
+  [
+   "cute",
+   "fox",
+   "eevee"
+  ],
+  [
+   "plumber",
+   "toad",
+   "mario"
+  ],
+  [
+   "fire",
+   "dinosaur",
+   "dragon"
+  ],
+  [
+   "mega-man",
+   "wall-e",
+   "robot"
+  ],
+  [
+   "bear",
+   "great-wall-of-china",
+   "panda"
+  ],
+  [
+   "mountain",
+   "burj-khalifa",
+   "mount-everest"
+  ],
+  [
+   "human",
+   "the-force",
+   "jedi"
+  ],
+  [
+   "plumber",
+   "monkey",
+   "donkey-kong"
+  ],
+  [
+   "protein-shake",
+   "weightlifting",
+   "gym"
+  ],
+  [
+   "dog",
+   "mushroom-kingdom",
+   "chain-chomp"
+  ],
+  [
+   "fox",
+   "chaos-emerald",
+   "tails"
+  ],
+  [
+   "colosseum",
+   "golden-snitch",
+   "quidditch"
+  ],
+  [
+   "stone",
+   "pull-up",
+   "rock-climbing"
+  ],
+  [
+   "human",
+   "kitchen",
+   "chef"
+  ],
+  [
+   "wizard",
+   "harry-potter",
+   "dumbledore"
+  ],
+  [
+   "web",
+   "candy",
+   "cotton-candy"
+  ],
+  [
+   "ninja",
+   "gym",
+   "rock-lee"
+  ],
+  [
+   "volcano",
+   "jedi",
+   "darth-vader"
+  ],
+  [
+   "castle",
+   "harry-potter",
+   "hogwarts"
+  ],
+  [
+   "turtle",
+   "bulbasaur",
+   "squirtle"
+  ],
+  [
+   "cat",
+   "dog",
+   "pet"
+  ],
+  [
+   "great-wall-of-china",
+   "squat",
+   "wall-sit"
+  ],
+  [
+   "shell",
+   "hot-sauce",
+   "taco"
+  ],
+  [
+   "mount-everest",
+   "push-up",
+   "mountain-climbers"
+  ],
+  [
+   "running",
+   "kunai",
+   "ninja"
+  ],
+  [
+   "wood",
+   "apple",
+   "tree"
+  ],
+  [
+   "flower",
+   "hidden-leaf-village",
+   "sakura-haruno"
+  ],
+  [
+   "pet",
+   "harry-potter",
+   "hedwig"
+  ],
+  [
+   "gold",
+   "meowth",
+   "coin"
+  ],
+  [
+   "dinosaur",
+   "king-kong",
+   "godzilla"
+  ],
+  [
+   "desert",
+   "city",
+   "las-vegas"
+  ],
+  [
+   "spicy",
+   "dog",
+   "hot-dog"
+  ],
+  [
+   "sphere",
+   "ocean",
+   "earth"
+  ],
+  [
+   "gorilla",
+   "island",
+   "king-kong"
+  ],
+  [
+   "gold",
+   "harry-potter",
+   "golden-snitch"
+  ],
+  [
+   "mask",
+   "hidden-leaf-village",
+   "kakashi"
+  ],
+  [
+   "human",
+   "sprint",
+   "running"
+  ],
+  [
+   "spicy",
+   "flower",
+   "fire-flower"
+  ],
+  [
+   "cow",
+   "kitchen",
+   "steak"
+  ],
+  [
+   "bee",
+   "farm",
+   "honey"
+  ],
+  [
+   "plumber",
+   "rainbow-road",
+   "mario"
+  ],
+  [
+   "charmander",
+   "godzilla",
+   "charizard"
+  ],
+  [
+   "fast-food-restaurant",
+   "eiffel-tower",
+   "french-fries"
+  ],
+  [
+   "crown",
+   "triforce",
+   "princess-zelda"
+  ],
+  [
+   "camera",
+   "karate",
+   "the-karate-kid"
+  ],
+  [
+   "mountain",
+   "plank",
+   "mountain-climbers"
+  ],
+  [
+   "sprint",
+   "chaos-emerald",
+   "sonic"
+  ],
+  [
+   "chef",
+   "cow",
+   "steak"
+  ],
+  [
+   "triangle",
+   "sphinx",
+   "pyramids-of-giza"
+  ],
+  [
+   "two",
+   "sonic",
+   "tails"
+  ],
+  [
+   "ball",
+   "quidditch",
+   "golden-snitch"
+  ],
+  [
+   "ketchup",
+   "fire-flower",
+   "hot-sauce"
+  ],
+  [
+   "forest",
+   "donkey-kong",
+   "jungle"
+  ],
+  [
+   "turtle",
+   "ash-ketchum",
+   "squirtle"
+  ],
+  [
+   "knight",
+   "triforce",
+   "link"
+  ],
+  [
+   "cold",
+   "owl",
+   "hedwig"
+  ],
+  [
+   "eye",
+   "kakashi",
+   "sharingan"
+  ],
+  [
+   "cube",
+   "water",
+   "ice"
+  ],
+  [
+   "sphere",
+   "darth-vader",
+   "death-star"
+  ],
+  [
+   "fish",
+   "jaws",
+   "shark"
+  ],
+  [
+   "ball",
+   "rice",
+   "onigiri"
+  ],
+  [
+   "mushroom",
+   "ghostbusters",
+   "luigi"
+  ],
+  [
+   "human",
+   "treadmill",
+   "running"
+  ],
+  [
+   "dragon",
+   "panda",
+   "kung-fu-panda"
+  ],
+  [
+   "human",
+   "hedwig",
+   "harry-potter"
+  ],
+  [
+   "plumber",
+   "gorilla",
+   "donkey-kong"
+  ],
+  [
+   "green",
+   "giant",
+   "hulk"
+  ],
+  [
+   "sharingan",
+   "thunderbolt",
+   "chidori"
+  ],
+  [
+   "cold",
+   "cow",
+   "ice-cream"
+  ],
+  [
+   "plumber",
+   "spaghetti",
+   "mario"
+  ],
+  [
+   "area-51",
+   "kirby",
+   "alien"
+  ],
+  [
+   "bread",
+   "fire-flower",
+   "toast"
+  ],
+  [
+   "ice",
+   "sweet",
+   "ice-cream"
+  ],
+  [
+   "milk",
+   "treadmill",
+   "protein-shake"
+  ],
+  [
+   "egg",
+   "chicken-nugget",
+   "chicken"
+  ],
+  [
+   "princess",
+   "monkey",
+   "donkey-kong"
+  ],
+  [
+   "red",
+   "green",
+   "yellow"
+  ],
+  [
+   "yellow",
+   "mouse",
+   "pikachu"
+  ],
+  [
+   "cute",
+   "ball",
+   "kirby"
+  ],
+  [
+   "fast",
+   "chef",
+   "fast-food-restaurant"
+  ],
+  [
+   "dinosaur",
+   "flower",
+   "bulbasaur"
+  ],
+  [
+   "fruit",
+   "donkey-kong",
+   "banana"
+  ],
+  [
+   "castle",
+   "link",
+   "princess-zelda"
+  ],
+  [
+   "gorilla",
+   "city",
+   "king-kong"
+  ],
+  [
+   "dog",
+   "hamburger",
+   "hot-dog"
+  ],
+  [
+   "volcano",
+   "tokyo-tower",
+   "mount-fuji"
+  ]
+ ],
+ "blocked": [],
+ "proposals": {
+  "Fruit Ninja": {
+   "pairs": [
+    [
+     "ninja",
+     "watermelon"
+    ],
+    [
+     "fruit",
+     "kung-fu"
+    ],
+    [
+     "ninja",
+     "apple"
+    ],
+    [
+     "fruit",
+     "kunai"
+    ],
+    [
+     "ninja",
+     "fruit"
+    ],
+    [
+     "ninja",
+     "fruit-salad"
+    ],
+    [
+     "sword",
+     "watermelon"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Time Bomb": {
+   "pairs": [
+    [
+     "clock",
+     "bomb"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Husky": {
+   "pairs": [
+    [
+     "ice",
+     "dog"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Fried Rice": {
+   "pairs": [
+    [
+     "egg",
+     "rice"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Fortune Cookie": {
+   "pairs": [
+    [
+     "cookie",
+     "great-wall-of-china"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Bermuda Triangle": {
+   "pairs": [
+    [
+     "triangle",
+     "pirates-of-the-caribbean"
+    ],
+    [
+     "triangle",
+     "island"
+    ],
+    [
+     "triangle",
+     "ocean"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Starfruit": {
+   "pairs": [
+    [
+     "star",
+     "sweet"
+    ],
+    [
+     "star",
+     "fruit"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Spacebar": {
+   "pairs": [
+    [
+     "space",
+     "key"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Rupee": {
+   "pairs": [
+    [
+     "coin",
+     "link"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Igloo": {
+   "pairs": [
+    [
+     "sphere",
+     "house"
+    ],
+    [
+     "ice",
+     "house"
+    ],
+    [
+     "cold",
+     "house"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Shy Guy": {
+   "pairs": [
+    [
+     "mask",
+     "mushroom-kingdom"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Cardinal": {
+   "pairs": [
+    [
+     "red",
+     "bird"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Leash": {
+   "pairs": [
+    [
+     "line",
+     "dog"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Garage": {
+   "pairs": [
+    [
+     "house",
+     "car"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Lady and the Tramp": {
+   "pairs": [
+    [
+     "love",
+     "spaghetti"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Apple Watch": {
+   "pairs": [
+    [
+     "clock",
+     "apple"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Blizzard": {
+   "pairs": [
+    [
+     "wind",
+     "cold"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Caesar Salad": {
+   "pairs": [
+    [
+     "king",
+     "salad"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Hylian Shield": {
+   "pairs": [
+    [
+     "shield",
+     "link"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Ninja Turtle": {
+   "pairs": [
+    [
+     "ninja",
+     "koopa-shell"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Bruce Banner": {
+   "pairs": [
+    [
+     "human",
+     "hulk"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Lemon Chicken": {
+   "pairs": [
+    [
+     "chicken",
+     "lemon"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Barney": {
+   "pairs": [
+    [
+     "purple",
+     "dinosaur"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Baguette": {
+   "pairs": [
+    [
+     "bread",
+     "eiffel-tower"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Cafeteria": {
+   "pairs": [
+    [
+     "kitchen",
+     "school"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Fedora": {
+   "pairs": [
+    [
+     "hat",
+     "indiana-jones"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Katana": {
+   "pairs": [
+    [
+     "ninja",
+     "sword"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Team Rocket": {
+   "pairs": [
+    [
+     "rocket",
+     "mewtwo"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Swedish Fish": {
+   "pairs": [
+    [
+     "sweet",
+     "fish"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Tatooine": {
+   "pairs": [
+    [
+     "desert",
+     "luke-skywalker"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Globe": {
+   "pairs": [
+    [
+     "sphere",
+     "earth"
+    ],
+    [
+     "sphere",
+     "school"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Baker": {
+   "pairs": [
+    [
+     "chef",
+     "bread"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Luigi's Mansion": {
+   "pairs": [
+    [
+     "house",
+     "luigi"
+    ],
+    [
+     "luigi",
+     "ghostbusters"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Cyclops": {
+   "pairs": [
+    [
+     "one",
+     "eye"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Triplets": {
+   "pairs": [
+    [
+     "three",
+     "baby"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Couple": {
+   "pairs": [
+    [
+     "two",
+     "love"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Elsa": {
+   "pairs": [
+    [
+     "princess",
+     "frozen"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Mario Kart": {
+   "pairs": [
+    [
+     "car",
+     "mario"
+    ],
+    [
+     "car",
+     "rainbow-road"
+    ],
+    [
+     "mario",
+     "cars"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Crystal Ball": {
+   "pairs": [
+    [
+     "sphere",
+     "wizard"
+    ],
+    [
+     "sphere",
+     "magic"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Lightning McQueen": {
+   "pairs": [
+    [
+     "thunderbolt",
+     "cars"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Basketball": {
+   "pairs": [
+    [
+     "sphere",
+     "space-jam"
+    ],
+    [
+     "orange",
+     "ball"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Drive-thru": {
+   "pairs": [
+    [
+     "fast-food-restaurant",
+     "car"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Polar Bear": {
+   "pairs": [
+    [
+     "ice",
+     "panda"
+    ],
+    [
+     "cold",
+     "bear"
+    ],
+    [
+     "white",
+     "bear"
+    ],
+    [
+     "bear",
+     "refrigerator"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Picnic": {
+   "pairs": [
+    [
+     "park",
+     "sandwich"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Batmobile": {
+   "pairs": [
+    [
+     "superhero",
+     "car"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Ice King": {
+   "pairs": [
+    [
+     "ice",
+     "crown"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Mickey Mouse": {
+   "pairs": [
+    [
+     "mouse",
+     "hollywood-sign"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Red Hot Chili Peppers": {
+   "pairs": [
+    [
+     "spicy",
+     "music"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Solid Snake": {
+   "pairs": [
+    [
+     "snake",
+     "box"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Tokyo": {
+   "pairs": [
+    [
+     "city",
+     "mount-fuji"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Dime": {
+   "pairs": [
+    [
+     "ten",
+     "coin"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Penny": {
+   "pairs": [
+    [
+     "brown",
+     "coin"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Tamagotchi": {
+   "pairs": [
+    [
+     "pet",
+     "video-game"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Ursa Major": {
+   "pairs": [
+    [
+     "star",
+     "bear"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Tennis Ball": {
+   "pairs": [
+    [
+     "yellow",
+     "ball"
+    ]
+   ],
+   "confidence": 2
+  },
+  "CrossFit": {
+   "pairs": [
+    [
+     "cross",
+     "gym"
+    ],
+    [
+     "cross",
+     "weightlifting"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Textbook": {
+   "pairs": [
+    [
+     "school",
+     "book"
+    ]
+   ],
+   "confidence": 3
+  },
+  "BB-8": {
+   "pairs": [
+    [
+     "eight",
+     "r2-d2"
+    ],
+    [
+     "circle",
+     "r2-d2"
+    ],
+    [
+     "ball",
+     "r2-d2"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Leafeon": {
+   "pairs": [
+    [
+     "leaf",
+     "eevee"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Money Tree": {
+   "pairs": [
+    [
+     "coin",
+     "tree"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Eclipse": {
+   "pairs": [
+    [
+     "moon",
+     "sun"
+    ],
+    [
+     "black",
+     "sun"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Electric Eel": {
+   "pairs": [
+    [
+     "electricity",
+     "fish"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Rubik's Cube": {
+   "pairs": [
+    [
+     "cube",
+     "magic"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Mimikyu": {
+   "pairs": [
+    [
+     "ghost",
+     "pikachu"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Snow White": {
+   "pairs": [
+    [
+     "white",
+     "princess"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Cucco": {
+   "pairs": [
+    [
+     "chicken",
+     "link"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Parrot": {
+   "pairs": [
+    [
+     "pirate",
+     "pet"
+    ],
+    [
+     "green",
+     "bird"
+    ],
+    [
+     "bird",
+     "jungle"
+    ],
+    [
+     "pirate",
+     "bird"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Pebble": {
+   "pairs": [
+    [
+     "tiny",
+     "stone"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Princess Leia": {
+   "pairs": [
+    [
+     "princess",
+     "the-force"
+    ],
+    [
+     "princess",
+     "death-star"
+    ],
+    [
+     "princess",
+     "space"
+    ],
+    [
+     "princess",
+     "luke-skywalker"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Marmalade": {
+   "pairs": [
+    [
+     "orange",
+     "jar"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Spelling Bee": {
+   "pairs": [
+    [
+     "bee",
+     "school"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Hot Potato": {
+   "pairs": [
+    [
+     "bomb",
+     "potato"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Time Stone": {
+   "pairs": [
+    [
+     "clock",
+     "gem"
+    ],
+    [
+     "clock",
+     "infinity-gauntlet"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Frozone": {
+   "pairs": [
+    [
+     "ice",
+     "superhero"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Snorkel": {
+   "pairs": [
+    [
+     "mask",
+     "swimming"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Marble": {
+   "pairs": [
+    [
+     "sphere",
+     "glass"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Baby Mario": {
+   "pairs": [
+    [
+     "baby",
+     "mario"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Nyan Cat": {
+   "pairs": [
+    [
+     "cat",
+     "rainbow-road"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Corn Snake": {
+   "pairs": [
+    [
+     "snake",
+     "corn"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Superman": {
+   "pairs": [
+    [
+     "alien",
+     "superhero"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Sunflower": {
+   "pairs": [
+    [
+     "yellow",
+     "flower"
+    ],
+    [
+     "sun",
+     "flower"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Mummy": {
+   "pairs": [
+    [
+     "zombie",
+     "desert"
+    ],
+    [
+     "zombie",
+     "pyramids-of-giza"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Sea Turtle": {
+   "pairs": [
+    [
+     "turtle",
+     "swimming"
+    ],
+    [
+     "turtle",
+     "ocean"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Metal Sonic": {
+   "pairs": [
+    [
+     "robot",
+     "sonic"
+    ]
+   ],
+   "confidence": 2
+  },
+  "The Flash": {
+   "pairs": [
+    [
+     "superhero",
+     "running"
+    ],
+    [
+     "fast",
+     "superhero"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Puss in Boots": {
+   "pairs": [
+    [
+     "cat",
+     "shrek"
+    ],
+    [
+     "knight",
+     "cat"
+    ],
+    [
+     "cat",
+     "sword"
+    ],
+    [
+     "meowth",
+     "shrek"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Heart of the Ocean": {
+   "pairs": [
+    [
+     "heart",
+     "titanic"
+    ],
+    [
+     "gem",
+     "titanic"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Calf": {
+   "pairs": [
+    [
+     "baby",
+     "cow"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Wave": {
+   "pairs": [
+    [
+     "water",
+     "wind"
+    ],
+    [
+     "ocean",
+     "surfing"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Aquarium": {
+   "pairs": [
+    [
+     "glass",
+     "finding-nemo"
+    ],
+    [
+     "fish",
+     "house"
+    ],
+    [
+     "fish",
+     "glass"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Amethyst": {
+   "pairs": [
+    [
+     "purple",
+     "gem"
+    ]
+   ],
+   "confidence": 2
+  },
+  "White Castle": {
+   "pairs": [
+    [
+     "castle",
+     "fast-food-restaurant"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Pizza Planet": {
+   "pairs": [
+    [
+     "fast-food-restaurant",
+     "toy-story"
+    ],
+    [
+     "pizza",
+     "toy-story"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Angry Birds": {
+   "pairs": [
+    [
+     "bird",
+     "pig"
+    ],
+    [
+     "bird",
+     "video-game"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Megalodon": {
+   "pairs": [
+    [
+     "shark",
+     "dinosaur"
+    ]
+   ],
+   "confidence": 2
+  },
+  "C-3PO": {
+   "pairs": [
+    [
+     "robot",
+     "gold"
+    ],
+    [
+     "gold",
+     "r2-d2"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Lollipop": {
+   "pairs": [
+    [
+     "baby",
+     "candy"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Piggy Bank": {
+   "pairs": [
+    [
+     "pig",
+     "box"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Elder Wand": {
+   "pairs": [
+    [
+     "wand",
+     "dumbledore"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Deku Tree": {
+   "pairs": [
+    [
+     "tree",
+     "link"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Hammerhead Shark": {
+   "pairs": [
+    [
+     "shark",
+     "hammer"
+    ]
+   ],
+   "confidence": 3
+  },
+  "8-Ball": {
+   "pairs": [
+    [
+     "black",
+     "eight"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Tadpole": {
+   "pairs": [
+    [
+     "frog",
+     "egg"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Chocolate Frog": {
+   "pairs": [
+    [
+     "frog",
+     "chocolate"
+    ],
+    [
+     "chocolate",
+     "hogwarts"
+    ]
+   ],
+   "confidence": 3
+  },
+  "London": {
+   "pairs": [
+    [
+     "city",
+     "big-ben"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Timeline": {
+   "pairs": [
+    [
+     "line",
+     "clock"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Stay Puft Marshmallow Man": {
+   "pairs": [
+    [
+     "ghost",
+     "marshmallow"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Sandboarding": {
+   "pairs": [
+    [
+     "desert",
+     "skiing"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Red Shell": {
+   "pairs": [
+    [
+     "red",
+     "shell"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Oasis": {
+   "pairs": [
+    [
+     "water",
+     "desert"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Buster Sword": {
+   "pairs": [
+    [
+     "sword",
+     "cloud-strife"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Black Eye": {
+   "pairs": [
+    [
+     "eye",
+     "boxing"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Astronaut": {
+   "pairs": [
+    [
+     "human",
+     "rocket"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Chocobo": {
+   "pairs": [
+    [
+     "chicken",
+     "cloud-strife"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Cherry Tomato": {
+   "pairs": [
+    [
+     "baby",
+     "tomato"
+    ]
+   ],
+   "confidence": 2
+  },
+  "1-Up Mushroom": {
+   "pairs": [
+    [
+     "mushroom",
+     "luigi"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Minecraft": {
+   "pairs": [
+    [
+     "video-game",
+     "steve"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Toblerone": {
+   "pairs": [
+    [
+     "mountain",
+     "chocolate"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Library": {
+   "pairs": [
+    [
+     "house",
+     "book"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Spark": {
+   "pairs": [
+    [
+     "fire",
+     "tiny"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Treasure Chest": {
+   "pairs": [
+    [
+     "pirate",
+     "box"
+    ],
+    [
+     "gold",
+     "box"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Bear Claw": {
+   "pairs": [
+    [
+     "bear",
+     "donut"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Sugar Cube": {
+   "pairs": [
+    [
+     "cube",
+     "candy"
+    ],
+    [
+     "cube",
+     "sweet"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Aku Aku": {
+   "pairs": [
+    [
+     "mask",
+     "crash-bandicoot"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Ship in a Bottle": {
+   "pairs": [
+    [
+     "ship",
+     "glass"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Los Angeles": {
+   "pairs": [
+    [
+     "city",
+     "hollywood-sign"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Peter Parker": {
+   "pairs": [
+    [
+     "human",
+     "spider-man"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Neo": {
+   "pairs": [
+    [
+     "one",
+     "the-matrix"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Kindergarten": {
+   "pairs": [
+    [
+     "baby",
+     "school"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Dandelion": {
+   "pairs": [
+    [
+     "wind",
+     "flower"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Cherry Blossom": {
+   "pairs": [
+    [
+     "flower",
+     "mount-fuji"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Catfish": {
+   "pairs": [
+    [
+     "cat",
+     "fish"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Starbucks": {
+   "pairs": [
+    [
+     "star",
+     "coffee"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Goldfish": {
+   "pairs": [
+    [
+     "orange",
+     "fish"
+    ]
+   ],
+   "confidence": 2
+  },
+  "UFO": {
+   "pairs": [
+    [
+     "alien",
+     "area-51"
+    ],
+    [
+     "alien",
+     "sky"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Maple Syrup": {
+   "pairs": [
+    [
+     "tree",
+     "pancake"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Sugar": {
+   "pairs": [
+    [
+     "white",
+     "sweet"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Arnold Schwarzenegger": {
+   "pairs": [
+    [
+     "weightlifting",
+     "the-terminator"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Cinderella": {
+   "pairs": [
+    [
+     "blue",
+     "princess"
+    ],
+    [
+     "princess",
+     "clock"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Calendar": {
+   "pairs": [
+    [
+     "clock",
+     "paper"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Wooden Sword": {
+   "pairs": [
+    [
+     "sword",
+     "wood"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Treasure Island": {
+   "pairs": [
+    [
+     "pirate",
+     "island"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Comic Book": {
+   "pairs": [
+    [
+     "superhero",
+     "book"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Bumblebee": {
+   "pairs": [
+    [
+     "yellow",
+     "robot"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Equator": {
+   "pairs": [
+    [
+     "line",
+     "earth"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Munchlax": {
+   "pairs": [
+    [
+     "baby",
+     "snorlax"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Bifrost": {
+   "pairs": [
+    [
+     "rainbow-road",
+     "thor"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Fossil": {
+   "pairs": [
+    [
+     "dinosaur",
+     "stone"
+    ],
+    [
+     "dinosaur",
+     "bone"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Cookie Jar": {
+   "pairs": [
+    [
+     "jar",
+     "cookie"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Dry Bones": {
+   "pairs": [
+    [
+     "bone",
+     "koopa-shell"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Sheik": {
+   "pairs": [
+    [
+     "ninja",
+     "princess-zelda"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Chicken Soup": {
+   "pairs": [
+    [
+     "chicken",
+     "soup"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Lightning": {
+   "pairs": [
+    [
+     "sky",
+     "thunderbolt"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Yoshi's Cookie": {
+   "pairs": [
+    [
+     "cookie",
+     "yoshi"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Rocky Road": {
+   "pairs": [
+    [
+     "chocolate",
+     "rocky"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Crying": {
+   "pairs": [
+    [
+     "tears",
+     "eye"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Ruby": {
+   "pairs": [
+    [
+     "fire",
+     "gem"
+    ],
+    [
+     "red",
+     "gem"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Snow": {
+   "pairs": [
+    [
+     "white",
+     "ice"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Clone Trooper": {
+   "pairs": [
+    [
+     "clone",
+     "stormtrooper"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Hot Cross Bun": {
+   "pairs": [
+    [
+     "cross",
+     "bread"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Meta Knight": {
+   "pairs": [
+    [
+     "knight",
+     "kirby"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Orange Chicken": {
+   "pairs": [
+    [
+     "orange",
+     "chicken"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Chick": {
+   "pairs": [
+    [
+     "baby",
+     "egg"
+    ],
+    [
+     "cute",
+     "chicken"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Wheel": {
+   "pairs": [
+    [
+     "circle",
+     "wood"
+    ]
+   ],
+   "confidence": 3
+  },
+  "El Dorado": {
+   "pairs": [
+    [
+     "city",
+     "gold"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Simba": {
+   "pairs": [
+    [
+     "lion",
+     "the-lion-king"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Garden": {
+   "pairs": [
+    [
+     "park",
+     "flower"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Cactus": {
+   "pairs": [
+    [
+     "desert",
+     "tree"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Haunted House": {
+   "pairs": [
+    [
+     "evil",
+     "house"
+    ],
+    [
+     "darkness",
+     "house"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Fish and Chips": {
+   "pairs": [
+    [
+     "fish",
+     "french-fries"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Queen Bee": {
+   "pairs": [
+    [
+     "bee",
+     "crown"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Ben 10": {
+   "pairs": [
+    [
+     "ten",
+     "superhero"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Shooting Star": {
+   "pairs": [
+    [
+     "star",
+     "fast"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Prism": {
+   "pairs": [
+    [
+     "triangle",
+     "glass"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Milky Way": {
+   "pairs": [
+    [
+     "space",
+     "milk"
+    ],
+    [
+     "star",
+     "milk"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Ash": {
+   "pairs": [
+    [
+     "fire",
+     "paper"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Star Fox": {
+   "pairs": [
+    [
+     "fox",
+     "super-star"
+    ],
+    [
+     "fox",
+     "space"
+    ],
+    [
+     "fox",
+     "video-game"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Zapdos": {
+   "pairs": [
+    [
+     "bird",
+     "thunderbolt"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Wasabi": {
+   "pairs": [
+    [
+     "green",
+     "spicy"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Dojo": {
+   "pairs": [
+    [
+     "house",
+     "karate"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Jukebox": {
+   "pairs": [
+    [
+     "coin",
+     "music"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Midnight": {
+   "pairs": [
+    [
+     "darkness",
+     "clock"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Morph Ball": {
+   "pairs": [
+    [
+     "sphere",
+     "samus"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Impostor": {
+   "pairs": [
+    [
+     "alien",
+     "among-us-crewmate"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Eyepatch": {
+   "pairs": [
+    [
+     "pirate",
+     "eye"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Illuminati": {
+   "pairs": [
+    [
+     "triangle",
+     "eye"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Swordfish": {
+   "pairs": [
+    [
+     "sword",
+     "swimming"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Rome": {
+   "pairs": [
+    [
+     "city",
+     "colosseum"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Honey Mustard": {
+   "pairs": [
+    [
+     "bee",
+     "mustard"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Supernova": {
+   "pairs": [
+    [
+     "star",
+     "bomb"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Kettlebell": {
+   "pairs": [
+    [
+     "sphere",
+     "dumbbell"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Greninja": {
+   "pairs": [
+    [
+     "frog",
+     "ash-ketchum"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Crop Circle": {
+   "pairs": [
+    [
+     "alien",
+     "corn"
+    ],
+    [
+     "alien",
+     "farm"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Chain": {
+   "pairs": [
+    [
+     "metal",
+     "link"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Rotten Tomatoes": {
+   "pairs": [
+    [
+     "tomato",
+     "hollywood-sign"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Emerald City": {
+   "pairs": [
+    [
+     "city",
+     "the-wizard-of-oz"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Window": {
+   "pairs": [
+    [
+     "square",
+     "glass"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Companion Cube": {
+   "pairs": [
+    [
+     "cube",
+     "love"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Emerald": {
+   "pairs": [
+    [
+     "forest",
+     "gem"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Catbus": {
+   "pairs": [
+    [
+     "car",
+     "my-neighbor-totoro"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Ghost Town": {
+   "pairs": [
+    [
+     "ghost",
+     "village"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Pandora's Box": {
+   "pairs": [
+    [
+     "evil",
+     "box"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Red Sea": {
+   "pairs": [
+    [
+     "red",
+     "ocean"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Christmas Tree": {
+   "pairs": [
+    [
+     "star",
+     "tree"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Princess Bubblegum": {
+   "pairs": [
+    [
+     "princess",
+     "candy"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Dubai": {
+   "pairs": [
+    [
+     "desert",
+     "burj-khalifa"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Peeps": {
+   "pairs": [
+    [
+     "chicken",
+     "marshmallow"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Ice Cream Truck": {
+   "pairs": [
+    [
+     "car",
+     "ice-cream"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Teahouse": {
+   "pairs": [
+    [
+     "house",
+     "tea"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Glasses": {
+   "pairs": [
+    [
+     "human",
+     "glass"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Prince": {
+   "pairs": [
+    [
+     "baby",
+     "crown"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Sea Lion": {
+   "pairs": [
+    [
+     "water",
+     "lion"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Mechagodzilla": {
+   "pairs": [
+    [
+     "robot",
+     "godzilla"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Popeye": {
+   "pairs": [
+    [
+     "spinach",
+     "hulk"
+    ],
+    [
+     "spinach",
+     "bicep-curl"
+    ],
+    [
+     "pipe",
+     "spinach"
+    ],
+    [
+     "human",
+     "spinach"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Sheet Music": {
+   "pairs": [
+    [
+     "paper",
+     "music"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Dungeon": {
+   "pairs": [
+    [
+     "castle",
+     "underground"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Lava Cake": {
+   "pairs": [
+    [
+     "volcano",
+     "cake"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Three Little Pigs": {
+   "pairs": [
+    [
+     "three",
+     "pig"
+    ]
+   ],
+   "confidence": 2
+  },
+  "The Witcher": {
+   "pairs": [
+    [
+     "video-game",
+     "geralt"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Nutella": {
+   "pairs": [
+    [
+     "jar",
+     "chocolate"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Yellow Submarine": {
+   "pairs": [
+    [
+     "yellow",
+     "ship"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Rocket League": {
+   "pairs": [
+    [
+     "rocket",
+     "video-game"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Honeycomb": {
+   "pairs": [
+    [
+     "bee",
+     "waffle"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Crusader": {
+   "pairs": [
+    [
+     "cross",
+     "knight"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Hawaii": {
+   "pairs": [
+    [
+     "island",
+     "surfing"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Jam": {
+   "pairs": [
+    [
+     "music",
+     "jelly"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Waluigi": {
+   "pairs": [
+    [
+     "purple",
+     "plumber"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Tin Man": {
+   "pairs": [
+    [
+     "iron-man",
+     "the-wizard-of-oz"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Baby Shark": {
+   "pairs": [
+    [
+     "baby",
+     "jaws"
+    ],
+    [
+     "shark",
+     "music"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Five Guys": {
+   "pairs": [
+    [
+     "five",
+     "hamburger"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Ice Cube": {
+   "pairs": [
+    [
+     "cube",
+     "ice"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Lunar Rover": {
+   "pairs": [
+    [
+     "moon",
+     "car"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Red Panda": {
+   "pairs": [
+    [
+     "fox",
+     "panda"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Dragon Ball": {
+   "pairs": [
+    [
+     "sphere",
+     "dragon"
+    ],
+    [
+     "dragon",
+     "ball"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Ghost Pepper": {
+   "pairs": [
+    [
+     "spicy",
+     "ghost"
+    ],
+    [
+     "ghost",
+     "hot-sauce"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Hummingbird": {
+   "pairs": [
+    [
+     "bird",
+     "flower"
+    ],
+    [
+     "bird",
+     "honey"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Warthog": {
+   "pairs": [
+    [
+     "car",
+     "master-chief"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Crouton": {
+   "pairs": [
+    [
+     "cube",
+     "toast"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Paris": {
+   "pairs": [
+    [
+     "city",
+     "love"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Pyramid": {
+   "pairs": [
+    [
+     "triangle",
+     "stone"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Movie": {
+   "pairs": [
+    [
+     "camera",
+     "hollywood-sign"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Fish Cake": {
+   "pairs": [
+    [
+     "fish",
+     "cake"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Farmhouse": {
+   "pairs": [
+    [
+     "farm",
+     "house"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Subway": {
+   "pairs": [
+    [
+     "line",
+     "underground"
+    ],
+    [
+     "underground",
+     "sandwich"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Cubone": {
+   "pairs": [
+    [
+     "bone",
+     "poke-ball"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Observatory": {
+   "pairs": [
+    [
+     "star",
+     "house"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Water Park": {
+   "pairs": [
+    [
+     "park",
+     "swimming"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Glaceon": {
+   "pairs": [
+    [
+     "eevee",
+     "frozen"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Rose": {
+   "pairs": [
+    [
+     "red",
+     "flower"
+    ],
+    [
+     "flower",
+     "love"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Diamond": {
+   "pairs": [
+    [
+     "gem",
+     "steve"
+    ],
+    [
+     "white",
+     "gem"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Yoga Ball": {
+   "pairs": [
+    [
+     "sphere",
+     "yoga"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Windmill": {
+   "pairs": [
+    [
+     "wind",
+     "house"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Spider Monkey": {
+   "pairs": [
+    [
+     "monkey",
+     "spider"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Tour de France": {
+   "pairs": [
+    [
+     "eiffel-tower",
+     "cycling"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Dragon Roll": {
+   "pairs": [
+    [
+     "dragon",
+     "sushi"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Cobra Kai": {
+   "pairs": [
+    [
+     "snake",
+     "karate"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Student": {
+   "pairs": [
+    [
+     "human",
+     "school"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Yeti": {
+   "pairs": [
+    [
+     "cold",
+     "gorilla"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Ocarina of Time": {
+   "pairs": [
+    [
+     "music",
+     "link"
+    ]
+   ],
+   "confidence": 2
+  },
+  "The Cat in the Hat": {
+   "pairs": [
+    [
+     "cat",
+     "hat"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Slytherin": {
+   "pairs": [
+    [
+     "snake",
+     "hogwarts"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Duet": {
+   "pairs": [
+    [
+     "two",
+     "music"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Mousetrap": {
+   "pairs": [
+    [
+     "mouse",
+     "cheese"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Flappy Bird": {
+   "pairs": [
+    [
+     "bird",
+     "pipe"
+    ]
+   ],
+   "confidence": 3
+  },
+  "DeLorean": {
+   "pairs": [
+    [
+     "car",
+     "back-to-the-future"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Pet Rock": {
+   "pairs": [
+    [
+     "pet",
+     "stone"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Keyblade": {
+   "pairs": [
+    [
+     "key",
+     "lightsaber"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Anaconda": {
+   "pairs": [
+    [
+     "snake",
+     "jungle"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Majora's Mask": {
+   "pairs": [
+    [
+     "mask",
+     "triforce"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Cairo": {
+   "pairs": [
+    [
+     "city",
+     "pyramids-of-giza"
+    ]
+   ],
+   "confidence": 2
+  },
+  "The Mandalorian": {
+   "pairs": [
+    [
+     "mask",
+     "grogu"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Sunset": {
+   "pairs": [
+    [
+     "red",
+     "sky"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Sailboat": {
+   "pairs": [
+    [
+     "wind",
+     "ship"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Balloon": {
+   "pairs": [
+    [
+     "circle",
+     "up"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Aquaman": {
+   "pairs": [
+    [
+     "superhero",
+     "atlantis"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Thriller": {
+   "pairs": [
+    [
+     "zombie",
+     "music"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Princess Daisy": {
+   "pairs": [
+    [
+     "orange",
+     "princess"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Magic 8-Ball": {
+   "pairs": [
+    [
+     "eight",
+     "magic"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Naruto Run": {
+   "pairs": [
+    [
+     "running",
+     "naruto"
+    ],
+    [
+     "ninja",
+     "sprint"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Doraemon": {
+   "pairs": [
+    [
+     "robot",
+     "cat"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Musician": {
+   "pairs": [
+    [
+     "human",
+     "music"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Cloud": {
+   "pairs": [
+    [
+     "white",
+     "sky"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Airship": {
+   "pairs": [
+    [
+     "sky",
+     "ship"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Three Blind Mice": {
+   "pairs": [
+    [
+     "three",
+     "mouse"
+    ]
+   ],
+   "confidence": 2
+  },
+  "King Cobra": {
+   "pairs": [
+    [
+     "king",
+     "snake"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Force Ghost": {
+   "pairs": [
+    [
+     "ghost",
+     "yoda"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Spaceship": {
+   "pairs": [
+    [
+     "space",
+     "rocket"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Caviar": {
+   "pairs": [
+    [
+     "fish",
+     "egg"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Toadette": {
+   "pairs": [
+    [
+     "pink",
+     "mushroom"
+    ]
+   ],
+   "confidence": 2
+  },
+  "New York City": {
+   "pairs": [
+    [
+     "apple",
+     "statue-of-liberty"
+    ],
+    [
+     "city",
+     "statue-of-liberty"
+    ],
+    [
+     "city",
+     "apple"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Black Hole": {
+   "pairs": [
+    [
+     "black",
+     "circle"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Blackbeard": {
+   "pairs": [
+    [
+     "black",
+     "pirate"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Chocolate Milk": {
+   "pairs": [
+    [
+     "cow",
+     "chocolate"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Mountain Biking": {
+   "pairs": [
+    [
+     "mountain",
+     "cycling"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Church": {
+   "pairs": [
+    [
+     "cross",
+     "house"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Valentine's Day": {
+   "pairs": [
+    [
+     "flower",
+     "chocolate"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Bob-omb": {
+   "pairs": [
+    [
+     "bomb",
+     "mushroom-kingdom"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Moonlight": {
+   "pairs": [
+    [
+     "light",
+     "moon"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Tom and Jerry": {
+   "pairs": [
+    [
+     "cat",
+     "mouse"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Spellbook": {
+   "pairs": [
+    [
+     "magic",
+     "book"
+    ]
+   ],
+   "confidence": 3
+  },
+  "London Eye": {
+   "pairs": [
+    [
+     "eye",
+     "big-ben"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Dr. Eggman": {
+   "pairs": [
+    [
+     "fried-egg",
+     "sonic"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Kitten": {
+   "pairs": [
+    [
+     "tiny",
+     "cat"
+    ],
+    [
+     "baby",
+     "cat"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Valentine": {
+   "pairs": [
+    [
+     "heart",
+     "paper"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Eel": {
+   "pairs": [
+    [
+     "fish",
+     "snake"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Paper Airplane": {
+   "pairs": [
+    [
+     "sky",
+     "paper"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Gryffindor": {
+   "pairs": [
+    [
+     "lion",
+     "hogwarts"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Bonsai": {
+   "pairs": [
+    [
+     "tiny",
+     "tree"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Horizon": {
+   "pairs": [
+    [
+     "ocean",
+     "sky"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Cuckoo Clock": {
+   "pairs": [
+    [
+     "bird",
+     "clock"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Amber": {
+   "pairs": [
+    [
+     "gem",
+     "honey"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Swimmer": {
+   "pairs": [
+    [
+     "human",
+     "swimming"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Glacier": {
+   "pairs": [
+    [
+     "ice",
+     "mountain"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Quadruplets": {
+   "pairs": [
+    [
+     "four",
+     "baby"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Tyrannosaurus Rex": {
+   "pairs": [
+    [
+     "dinosaur",
+     "crown"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Canary": {
+   "pairs": [
+    [
+     "yellow",
+     "bird"
+    ]
+   ],
+   "confidence": 2
+  },
+  "iPod": {
+   "pairs": [
+    [
+     "music",
+     "apple"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Sapphire": {
+   "pairs": [
+    [
+     "blue",
+     "gem"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Japan": {
+   "pairs": [
+    [
+     "island",
+     "mount-fuji"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Firefox": {
+   "pairs": [
+    [
+     "fire",
+     "fox"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Sharknado": {
+   "pairs": [
+    [
+     "wind",
+     "shark"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Purple Heart": {
+   "pairs": [
+    [
+     "purple",
+     "heart"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Kevin Bacon": {
+   "pairs": [
+    [
+     "bacon",
+     "hollywood-sign"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Paper Towel": {
+   "pairs": [
+    [
+     "kitchen",
+     "paper"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Weeping Willow": {
+   "pairs": [
+    [
+     "tree",
+     "tears"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Sapling": {
+   "pairs": [
+    [
+     "baby",
+     "tree"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Great White Shark": {
+   "pairs": [
+    [
+     "white",
+     "shark"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Mooncake": {
+   "pairs": [
+    [
+     "moon",
+     "cake"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Bento": {
+   "pairs": [
+    [
+     "box",
+     "rice"
+    ],
+    [
+     "box",
+     "sushi"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Woodpecker": {
+   "pairs": [
+    [
+     "bird",
+     "wood"
+    ]
+   ],
+   "confidence": 2
+  },
+  "T-Rex": {
+   "pairs": [
+    [
+     "king",
+     "dinosaur"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Poison Dart Frog": {
+   "pairs": [
+    [
+     "poison",
+     "frog"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Teenage Mutant Ninja Turtles": {
+   "pairs": [
+    [
+     "four",
+     "turtle"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Heavy Metal": {
+   "pairs": [
+    [
+     "metal",
+     "music"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Gladiator": {
+   "pairs": [
+    [
+     "sword",
+     "colosseum"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Love Triangle": {
+   "pairs": [
+    [
+     "triangle",
+     "love"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Boxer": {
+   "pairs": [
+    [
+     "dog",
+     "boxing"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Penguin": {
+   "pairs": [
+    [
+     "bird",
+     "swimming"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Redwood": {
+   "pairs": [
+    [
+     "red",
+     "wood"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Cub": {
+   "pairs": [
+    [
+     "baby",
+     "lion"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Pichu": {
+   "pairs": [
+    [
+     "egg",
+     "pikachu"
+    ],
+    [
+     "baby",
+     "pikachu"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Flashbang": {
+   "pairs": [
+    [
+     "light",
+     "bomb"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Silver Surfer": {
+   "pairs": [
+    [
+     "superhero",
+     "surfing"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Spring": {
+   "pairs": [
+    [
+     "spiral",
+     "metal"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Golden Ticket": {
+   "pairs": [
+    [
+     "paper",
+     "charlie-and-the-chocolate-factory"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Brass Knuckles": {
+   "pairs": [
+    [
+     "metal",
+     "knuckles"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Garfield": {
+   "pairs": [
+    [
+     "orange",
+     "cat"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Speedrun": {
+   "pairs": [
+    [
+     "video-game",
+     "sprint"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Gelato": {
+   "pairs": [
+    [
+     "ice-cream",
+     "venice"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Eyeball": {
+   "pairs": [
+    [
+     "ball",
+     "eye"
+    ]
+   ],
+   "confidence": 3
+  },
+  "X-Ray": {
+   "pairs": [
+    [
+     "bone",
+     "camera"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Phoenix": {
+   "pairs": [
+    [
+     "bird",
+     "volcano"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Metroid": {
+   "pairs": [
+    [
+     "alien",
+     "samus"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Photobomb": {
+   "pairs": [
+    [
+     "bomb",
+     "camera"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Space Pirate": {
+   "pairs": [
+    [
+     "pirate",
+     "space"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Carbonara": {
+   "pairs": [
+    [
+     "egg",
+     "spaghetti"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Wonder Woman": {
+   "pairs": [
+    [
+     "princess",
+     "superhero"
+    ]
+   ],
+   "confidence": 2
+  },
+  "No-Face": {
+   "pairs": [
+    [
+     "ghost",
+     "spirited-away"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Dragon Warrior": {
+   "pairs": [
+    [
+     "dragon",
+     "kung-fu-panda"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Teddy Bear": {
+   "pairs": [
+    [
+     "cute",
+     "bear"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Rare Candy": {
+   "pairs": [
+    [
+     "candy",
+     "ash-ketchum"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Beehive": {
+   "pairs": [
+    [
+     "bee",
+     "box"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Unicycle": {
+   "pairs": [
+    [
+     "one",
+     "cycling"
+    ]
+   ],
+   "confidence": 3
+  },
+  "One Piece": {
+   "pairs": [
+    [
+     "one",
+     "pirate"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Rock Candy": {
+   "pairs": [
+    [
+     "stone",
+     "candy"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Venusaur": {
+   "pairs": [
+    [
+     "flower",
+     "bulbasaur"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Seven Wonders of the World": {
+   "pairs": [
+    [
+     "seven",
+     "great-wall-of-china"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Truffle": {
+   "pairs": [
+    [
+     "pig",
+     "mushroom"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Michelin Star": {
+   "pairs": [
+    [
+     "star",
+     "ratatouille"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Papyrus": {
+   "pairs": [
+    [
+     "ancient",
+     "paper"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Buffalo Wings": {
+   "pairs": [
+    [
+     "chicken",
+     "hot-sauce"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Food Truck": {
+   "pairs": [
+    [
+     "kitchen",
+     "car"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Lullaby": {
+   "pairs": [
+    [
+     "baby",
+     "music"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Laika": {
+   "pairs": [
+    [
+     "dog",
+     "rocket"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Antarctica": {
+   "pairs": [
+    [
+     "ice",
+     "desert"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Bowser Jr.": {
+   "pairs": [
+    [
+     "baby",
+     "bowser"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Chicken Sandwich": {
+   "pairs": [
+    [
+     "chicken",
+     "sandwich"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Lighthouse": {
+   "pairs": [
+    [
+     "light",
+     "house"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Flash": {
+   "pairs": [
+    [
+     "camera",
+     "thunderbolt"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Caveman": {
+   "pairs": [
+    [
+     "human",
+     "ice-age"
+    ]
+   ],
+   "confidence": 2
+  },
+  "Ender Dragon": {
+   "pairs": [
+    [
+     "dragon",
+     "steve"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Lionfish": {
+   "pairs": [
+    [
+     "fish",
+     "lion"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Venom": {
+   "pairs": [
+    [
+     "alien",
+     "spider-man"
+    ]
+   ],
+   "confidence": 3
+  },
+  "Breakfast": {
+   "pairs": [
+    [
+     "egg",
+     "bacon"
+    ]
+   ],
+   "confidence": 2
+  }
+ }
+}

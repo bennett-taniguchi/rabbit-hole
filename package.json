@@ -1,0 +1,34 @@
+{
+  "name": "concept-forge",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "vectors": "tsx scripts/build-vectors.ts",
+    "data": "npm run wiki && npm run vectors && npm run game",
+    "try": "tsx scripts/try.ts",
+    "wiki": "tsx scripts/wiki.ts",
+    "eval": "tsx scripts/eval.ts",
+    "game": "tsx scripts/gen-game.ts",
+    "icons": "tsx scripts/icons.ts",
+    "kg": "tsx scripts/kg.ts",
+    "audit": "tsx scripts/audit.ts",
+    "apply-review": "tsx scripts/apply-review.ts",
+    "ai:models": "tsx scripts/ai/models.ts",
+    "ai:attributes": "tsx scripts/ai-attributes.ts",
+    "ai:pairs": "tsx scripts/ai-pairs.ts",
+    "ai:newcards": "tsx scripts/ai-newcards.ts",
+    "data:new": "npm run icons && npm run wiki && npm run kg && npm run vectors && npm run game"
+  },
+  "devDependencies": {
+    "@huggingface/transformers": "^3.5.1",
+    "@iconify-json/game-icons": "^1.2.4",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
