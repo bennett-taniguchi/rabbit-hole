@@ -1,4 +1,7 @@
-# Cloudflare Pages project for the site. Pictures are served separately from an R2 bucket.
+# Cloudflare Workers static-assets site (the successor to Pages). Serves the built app and
+# game data from dist/; pictures are served separately from an R2 bucket (VITE_IMG_BASE).
 name = "rabbit-hole"
-pages_build_output_dir = "dist"
 compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./dist"

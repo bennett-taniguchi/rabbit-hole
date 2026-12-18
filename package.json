@@ -15,7 +15,7 @@
     "data": "npm run fetch && npm run text && npm run images && npm run views && npm run onthisday && npm run build-data",
     "preview": "vite preview",
     "upload-images": "tsx scripts/upload-images.ts",
-    "deploy": "npm run build && wrangler pages deploy"
+    "deploy": "npm run build && wrangler deploy"
   },
   "devDependencies": {
     "@aws-sdk/client-s3": "^3.1193.0",

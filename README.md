@@ -58,8 +58,9 @@ understands, with their units and fact sentences, are listed in `src/props.ts`.
 
 ## Deploying to Cloudflare
 
-The site is static: Cloudflare Pages serves the app and `public/data/`, and an R2 bucket serves
-the pictures (16,000+ files, too many to bundle with the site). Free tiers cover both.
+The site is static: a Cloudflare Worker serves the built app and `public/data/` as static assets
+(`wrangler.toml`), and an R2 bucket serves the pictures (16,000+ files, kept out of the site
+bundle). Free tiers cover both. Live at https://rabbit-hole.bennettt356.workers.dev.
 
 One-time setup on Cloudflare:
 
@@ -72,21 +73,21 @@ One-time setup on Cloudflare:
 4. Copy `.env.example` to `.env` and fill it in: `VITE_IMG_BASE` is the public address from step 2,
    with a trailing slash.
 
-Then, from this folder:
+Then:
 
 ```sh
-npm run upload-images                                   # pictures → R2 (reruns send only new ones)
-npx wrangler login                                      # once, opens the browser
-npx wrangler pages project create rabbit-hole --production-branch main   # once
-npm run deploy                                          # build and publish
+npm run upload-images   # pictures → R2 (reruns send only new ones)
+npx wrangler login      # once, opens the browser
+npm run deploy          # build and publish
 ```
 
-The site is then at `https://rabbit-hole.pages.dev` (a custom domain can be added under the Pages
-project's Custom domains). Rerun `npm run deploy` to publish changes.
+Rerun `npm run deploy` to publish changes. A custom domain can be added under the Worker's
+Settings > Domains & Routes.
 
-To deploy on every push instead, connect the GitHub repo under Workers & Pages > Create >
-Pages > Connect to Git, with build command `npm run build`, output directory `dist`, and an
-environment variable `VITE_IMG_BASE`. Pictures still go up with `npm run upload-images`.
+To deploy on every push instead, connect the GitHub repo under Workers & Pages > the
+`rabbit-hole` Worker > Settings > Build, with build command `npm run build`, deploy command
+`npx wrangler deploy`, and a build variable `VITE_IMG_BASE`. Pictures still go up with
+`npm run upload-images`.
 
 ## Licenses
 
