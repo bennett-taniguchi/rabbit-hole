@@ -116,7 +116,9 @@ for (const spec of CATEGORIES) {
   const data: CategoryData = { id: spec.id, label: spec.label, noun: spec.noun, images: spec.images, groups, phrases, entities };
   writeJson(`public/data/${spec.id}.json`, data);
   const years = entities.flatMap((e) => (e.year === undefined ? [] : [e.year]));
-  index.push({ id: spec.id, label: spec.label, images: spec.images, count: entities.length, ...(years.length ? { minYear: Math.min(...years), maxYear: Math.max(...years) } : {}) });
+  // the home screen's tile picture: the entry in the most Wikipedias (lasting fame, not news)
+  const cover = spec.images ? [...entities].sort((a, b) => b.sl - a.sl).find((e) => e.img?.startsWith('img/'))?.img : undefined;
+  index.push({ id: spec.id, label: spec.label, images: spec.images, count: entities.length, ...(cover ? { cover } : {}), ...(years.length ? { minYear: Math.min(...years), maxYear: Math.max(...years) } : {}) });
   const withClues = entities.filter((e) => e.clues.length >= 5).length;
   console.log(`${spec.id.padEnd(11)} ${entities.length} entities · ${entities.filter((e) => e.img).length} images · ${withClues} with ≥5 clues · ${Object.keys(groups).length} groups`);
 }

@@ -1,8 +1,9 @@
 # Rabbit Hole
 
 A trivia show built from Wikidata, Wikipedia and Wikimedia Commons. Shows are six rounds of the
-easier, tile-based games: Picture Reveal, Hidden Connections, Around the World, What Year? and
-Odd One Out. Harder games (Hot or Cold, Top Ten, Don't Match, Higher or Lower, Timeline,
+easier, tile-based games: Picture Reveal, Hidden Connections, Around the World, Match Up,
+Sort It, What Year? and Odd One Out. Each has a Hint button (which costs points) and a way to
+skip a question you have no idea about. Harder games (Hot or Cold, Top Ten, Don't Match, Higher or Lower, Timeline,
 Real or Fake) are under "More games" on the home screen.
 
 Nothing is labeled by hand or by a model. Every question is generated from structured fields:

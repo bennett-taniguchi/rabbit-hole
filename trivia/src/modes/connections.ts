@@ -5,10 +5,12 @@ import { groupLabel, known, num } from '../data';
 import { PROPS } from '../props';
 import type { Rng } from '../rng';
 import type { CategoryData, Entity } from '../types';
-import { h } from '../ui';
+import { h, tools } from '../ui';
 import type { Mode, RoundResult } from './types';
 
 const MISTAKES = 4;
+const HINTS = 2;
+const HINT_COST = 60;
 
 export type TileKind = 'name' | 'picture' | 'flag';
 export interface Tile {
@@ -88,6 +90,8 @@ export function board(el: HTMLElement, chosen: Group[], rng: Rng, done: (r: Roun
   const solvedEl = h('div.cx-solved');
   const grid = h('div.cx-grid');
   const status = h('div.cx-status');
+  const hinted: string[] = [];
+  const hintsEl = h('div.cx-hints');
   const render = () => {
     grid.replaceChildren(
       ...all
@@ -115,8 +119,10 @@ export function board(el: HTMLElement, chosen: Group[], rng: Rng, done: (r: Roun
     for (const g of chosen) if (!solved.includes(g.label)) reveal(g.label);
     render();
     buttons.remove();
+    bar.lock();
     const n = solvedByPlayer.size;
-    setTimeout(() => done({ score: Math.round((n / 4) * 850 + (n === 4 ? (MISTAKES - mistakes) * 37.5 : 0)), summary: `${n} of 4 groups` }), 2500);
+    const score = Math.max(0, Math.round((n / 4) * 850 + (n === 4 ? (MISTAKES - mistakes) * 37.5 : 0)) - hinted.length * HINT_COST);
+    setTimeout(() => done({ score, summary: `${n} of 4 groups${hinted.length ? ` · ${hinted.length} hint${hinted.length > 1 ? 's' : ''}` : ''}` }), 2500);
   };
   const submit = () => {
     if (selected.size !== 4) return;
@@ -138,11 +144,24 @@ export function board(el: HTMLElement, chosen: Group[], rng: Rng, done: (r: Roun
     if (best === 3) status.textContent += ' · One away…';
     if (solvedByPlayer.size === 4 || mistakes >= MISTAKES) end();
   };
+  // a hint names one of the groups still hidden
+  const bar = tools({
+    hint: () => {
+      const g = chosen.find((x) => !solved.includes(x.label) && !hinted.includes(x.label));
+      if (!g) return false;
+      hinted.push(g.label);
+      hintsEl.append(h('span.cx-hint', null, `One group: ${g.label}`));
+      return hinted.length < HINTS;
+    },
+    hintLabel: `Hint (−${HINT_COST})`,
+    skip: () => end(),
+    skipLabel: 'Show answers',
+  });
   const buttons = h('div.actions', null,
     h('button.btn', { onclick: () => { all.splice(0, all.length, ...rng.shuffle(all)); render(); } }, 'Shuffle'),
     h('button.btn', { onclick: () => { selected.clear(); render(); } }, 'Deselect'),
     h('button.btn.primary', { onclick: submit }, 'Submit'),
   );
   render();
-  el.append(solvedEl, grid, status, buttons);
+  el.append(solvedEl, hintsEl, grid, status, buttons, bar.el);
 }

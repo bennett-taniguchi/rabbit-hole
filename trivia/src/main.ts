@@ -1,9 +1,10 @@
 import './style.css';
+import './polish.css';
 import { loadCategory, loadIndex } from './data';
 import { TIERS, allows, applyFilters, defaultFilters, loadFilters, parseYear, rangeSet, saveFilters, showYear, yearBounds, type Filters } from './filters';
 import { Rng } from './rng';
 import type { CategoryIndex } from './types';
-import { h } from './ui';
+import { countUp, h, icon } from './ui';
 import type { Mode, Round, RoundResult } from './modes/types';
 import { topN } from './modes/topn';
 import { higherLower } from './modes/higherlower';
@@ -16,9 +17,11 @@ import { reveal } from './modes/reveal';
 import { closeness } from './modes/closeness';
 import { world } from './modes/world';
 import { yearGuess } from './modes/yearguess';
+import { matchUp } from './modes/matchup';
+import { sortIt } from './modes/sortit';
 
 /** The easier, tile-based games: shown up front and used by shows. */
-const FEATURED: Mode[] = [reveal, connections, world, yearGuess, oddOne];
+const FEATURED: Mode[] = [reveal, connections, world, matchUp, sortIt, yearGuess, oddOne];
 /** Harder games, tucked under "More games" and only played on purpose. */
 const MORE: Mode[] = [closeness, topN, noMatch, higherLower, timeline, realFake];
 const MODES: Mode[] = [...FEATURED, ...MORE];
@@ -69,20 +72,28 @@ function home() {
     // deselected categories stay playable when picked directly, just dimmed
     for (const b of main.querySelectorAll<HTMLElement>('.cat')) b.classList.toggle('off', !filters.cats.includes(b.dataset.cat!));
   };
-  const modeBtn = (m: Mode) => track(h('button.mode', { onclick: () => runShow({ seed: String(Math.random()), key: `mode-${m.id}`, mode: m.id }) }, h('b', null, m.name), h('span', null, m.blurb)));
+  const modeBtn = (m: Mode) =>
+    track(h('button.mode', { onclick: () => runShow({ seed: String(Math.random()), key: `mode-${m.id}`, mode: m.id }) },
+      icon(m.id, 'mode-icon'), h('span.mode-text', null, h('b', null, m.name), h('span', null, m.blurb))));
+  const dateLabel = new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
   const main = h('div.home', null,
-    h('header.hero', null, h('h1', null, 'Rabbit Hole'), h('p', null, 'Trivia built from Wikipedia. Pick a category and play six quick rounds.')),
+    h('header.hero', null, h('div.eyebrow', null, 'A trivia show built from Wikipedia'), h('h1', null, 'Rabbit Hole'), h('p', null, 'Pick a category and play six quick rounds.')),
     h('section.cats', null,
-      ...index.map((c) =>
-        track(h('button.cat', { 'data-cat': c.id, onclick: () => runShow({ seed: String(Math.random()), key: `cat-${c.id}`, category: c.id }) },
-          h('b', null, c.label), h('span', null, `${c.count.toLocaleString('en-US')} entries${best[`cat-${c.id}`] ? ` · best ${best[`cat-${c.id}`]}` : ''}`))),
+      ...index.map((c, k) =>
+        track(h(`button.cat${c.cover ? '.has-cover' : ''}`, {
+          'data-cat': c.id,
+          // categories without pictures get a color of their own instead
+          style: c.cover ? `--cover: url("${c.cover}")` : `--hue: ${Math.round((k * 137.5) % 360)}`,
+          onclick: () => runShow({ seed: String(Math.random()), key: `cat-${c.id}`, category: c.id }),
+        },
+          h('span.cat-text', null, h('b', null, c.label), h('span', null, `${c.count.toLocaleString('en-US')} entries${best[`cat-${c.id}`] ? ` · best ${best[`cat-${c.id}`]}` : ''}`)))),
       ),
     ),
     h('section.play', null,
       h('button.show-btn.primary', { onclick: () => runShow({ seed: `daily-${today}`, key: `daily-${today}`, daily: true }) },
-        h('b', null, 'Daily Show'), h('span', null, `Same questions for everyone today, so filters don't apply${best[`daily-${today}`] ? ` · your score ${best[`daily-${today}`]}` : ''}`)),
+        h('small.kicker', null, dateLabel), h('b', null, 'Daily Show'), h('span', null, `Same questions for everyone today, so filters don't apply${best[`daily-${today}`] ? ` · your score ${best[`daily-${today}`]}` : ''}`)),
       track(h('button.show-btn', { onclick: () => runShow({ seed: String(Math.random()), key: 'quick' }) },
-        h('b', null, 'Quick Show'), h('span', null, `Your categories, mixed${best.quick ? ` · best ${best.quick}` : ''}`))),
+        h('small.kicker', null, 'Six rounds'), h('b', null, 'Quick Show'), h('span', null, `Your categories, mixed${best.quick ? ` · best ${best.quick}` : ''}`))),
     ),
     status,
     h('h2', null, 'Games'),
@@ -255,14 +266,22 @@ async function runShow(opts: ShowOpts) {
     if (!built) break;
     used.push(built.mode.id);
     const { mode, round } = built;
-    const hud = () => h('div.hud', null, h('span', null, `Round ${r + 1} of ${ROUNDS}`), h('span', null, mode.name), h('span', null, `Score ${total.toLocaleString('en-US')}`));
+    const hud = () =>
+      h('div.hud', null,
+        h('button.hud-quit', { type: 'button', title: 'Quit to home', 'aria-label': 'Quit to home', onclick: () => confirm('Quit this show?') && home() }, '×'),
+        h('div.hud-progress', { 'aria-label': `Round ${r + 1} of ${ROUNDS}` },
+          ...Array.from({ length: ROUNDS }, (_, k) => h(`span.seg${k < r ? '.done' : k === r ? '.now' : ''}`))),
+        h('div.hud-mode', null, icon(mode.id), h('span', null, mode.name)),
+        h('div.hud-score', null, h('small', null, 'Score'), h('b', null, total.toLocaleString('en-US'))),
+      );
 
     // intro: category → subcategory → goal
     await new Promise<void>((go) =>
       screen(
         hud(),
         h('div.intro', null,
-          h('div.intro-mode', null, mode.name),
+          icon(mode.id, 'intro-icon'),
+          h('div.intro-mode', null, `Round ${r + 1} · ${mode.name}`),
           h('div.intro-sub', null, round.subtitle),
           h('p.intro-goal', null, round.goal),
           h('button.btn.primary.big', { onclick: () => go() }, 'Start'),
@@ -272,7 +291,7 @@ async function runShow(opts: ShowOpts) {
 
     const result = await new Promise<RoundResult>((resolve) => {
       const area = h('div.round');
-      screen(hud(), h('div.round-head', null, h('div.round-sub', null, round.subtitle), h('div.round-goal', null, round.goal)), area);
+      screen(hud(), h('div.round-head', null, icon(mode.id, 'round-icon'), h('div', null, h('div.round-sub', null, round.subtitle), h('div.round-goal', null, round.goal))), area);
       let finished = false;
       round.mount(area, (res) => {
         if (finished) return;
@@ -280,20 +299,27 @@ async function runShow(opts: ShowOpts) {
         resolve(res);
       });
     });
+    const before = total;
     total += result.score;
-    results.push({ mode: mode.name, subtitle: round.subtitle, result });
+    results.push({ mode: mode.id, subtitle: round.subtitle, result });
 
     if (r < ROUNDS - 1) {
-      await new Promise<void>((go) =>
+      const gained = h('div.result-score', null, '+0');
+      const running = h('b', null, before.toLocaleString('en-US'));
+      await new Promise<void>((go) => {
         screen(
           hud(),
           h('div.result', null,
-            h('div.result-score', null, `+${result.score}`),
+            h('div.result-label', null, result.score >= 700 ? 'Great round!' : result.score >= 350 ? 'Nice work' : 'Round over'),
+            gained,
             h('div.result-sum', null, result.summary),
+            h('div.result-total', null, 'Total ', running),
             h('button.btn.primary.big', { onclick: () => go() }, 'Next round'),
           ),
-        ),
-      );
+        );
+        countUp(gained, 0, result.score, 800, (n) => `+${n}`);
+        countUp(running, before, total, 1000);
+      });
     }
   }
 
@@ -309,17 +335,20 @@ async function runShow(opts: ShowOpts) {
   }
   saveBest(opts.key, total);
   const max = results.length * 1000;
+  const finalNum = h('span', null, '0');
+  const name = (id: string) => MODES.find((m) => m.id === id)?.name ?? id;
   screen(
     h('div.final', null,
-      h('h2', null, 'Show over'),
-      h('div.final-score', null, total.toLocaleString('en-US'), h('small', null, ` / ${max.toLocaleString('en-US')}`)),
-      h('ol.final-list', null, ...results.map((x) => h('li', null, h('b', null, x.mode), h('span', null, x.subtitle), h('span', null, x.result.summary), h('em', null, String(x.result.score))))),
+      h('div.result-label', null, total >= max * 0.6 ? 'What a show!' : 'Show over'),
+      h('div.final-score', null, finalNum, h('small', null, ` / ${max.toLocaleString('en-US')}`)),
+      h('ol.final-list', null, ...results.map((x) => h('li', null, icon(x.mode, 'final-icon'), h('b', null, name(x.mode)), h('span', null, x.subtitle), h('span', null, x.result.summary), h('em', null, String(x.result.score))))),
       h('div.actions', null,
         h('button.btn.primary', { onclick: () => runShow({ ...opts, seed: opts.key.startsWith('daily') ? opts.seed : String(Math.random()) }) }, 'Play again'),
         h('button.btn', { onclick: home }, 'Home'),
       ),
     ),
   );
+  countUp(finalNum, 0, total, 1200);
 }
 
 loadIndex().then((i) => {

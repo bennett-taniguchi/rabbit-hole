@@ -45,6 +45,8 @@ export interface CategoryIndex {
   label: string;
   images: boolean;
   count: number;
+  /** picture for the home screen tile */
+  cover?: string;
   /** range of entity years, when any have dates */
   minYear?: number;
   maxYear?: number;

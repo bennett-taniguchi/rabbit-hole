@@ -2,7 +2,7 @@
 import { known } from '../data';
 import { matches } from '../match';
 import type { Entity } from '../types';
-import { guessBox, h, picture, toast } from '../ui';
+import { guessBox, h, picture, toast, tools } from '../ui';
 import type { Mode } from './types';
 
 const IMAGES = 3;
@@ -40,6 +40,7 @@ export const reveal: Mode = {
             finished = true;
             clearInterval(iv);
             input.disabled = true;
+            bar.lock();
             letters.forEach((_, k) => shown.add(k));
             draw();
             const pts = won ? Math.round(150 + 850 * Math.max(0, (hiddenIdx.length - revealed) / hiddenIdx.length)) : 0;
@@ -58,10 +59,23 @@ export const reveal: Mode = {
             shown.add(hiddenIdx[revealed++]);
             draw();
           }, step);
+          // a hint fills in a fifth of the letters, which costs what waiting for them would
+          const bar = tools({
+            hint: () => {
+              const n = Math.max(1, Math.round(hiddenIdx.length * 0.2));
+              for (let k = 0; k < n && revealed < hiddenIdx.length - 1; k++) shown.add(hiddenIdx[revealed++]);
+              draw();
+              input.focus();
+              return revealed < hiddenIdx.length - 1;
+            },
+            hintLabel: 'Hint: more letters',
+            skip: () => end(false),
+            skipLabel: "I don't know",
+          });
           const note = h('div.rv-note', null, `Picture ${i + 1} of ${picks.length}`);
           const input = guessBox('What is it?', (text) => (matches(text, e) ? end(true) : toast(el, 'Nope', 'bad')));
           draw();
-          stage.replaceChildren(picture(e, 'large'), blanks, input, note);
+          stage.replaceChildren(picture(e, 'large'), blanks, input, bar.el, note);
           input.focus();
         };
         next();
