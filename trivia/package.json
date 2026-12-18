@@ -1,0 +1,22 @@
+{
+  "name": "wiki-trivia",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "fetch": "tsx scripts/fetch-wikidata.ts",
+    "text": "tsx scripts/fetch-text.ts",
+    "images": "tsx scripts/fetch-images.ts",
+    "views": "tsx scripts/fetch-views.ts",
+    "build-data": "tsx scripts/build-data.ts",
+    "data": "npm run fetch && npm run text && npm run images && npm run views && npm run build-data"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
