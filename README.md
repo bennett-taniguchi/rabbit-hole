@@ -1,5 +1,7 @@
 # Rabbit Hole
 
+**Play it: https://rabbit-hole.bennettt356.workers.dev**
+
 A trivia show built from Wikipedia, Wikidata and Wikimedia Commons: 16 categories and about
 20,000 entries, from animals and dinosaurs to novels and space missions.
 
