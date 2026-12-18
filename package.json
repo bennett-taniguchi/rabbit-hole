@@ -1,34 +1,28 @@
 {
-  "name": "concept-forge",
+  "name": "wiki-trivia",
   "private": true,
   "version": "0.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
+    "fetch": "tsx scripts/fetch-wikidata.ts",
+    "text": "tsx scripts/fetch-text.ts",
+    "images": "tsx scripts/fetch-images.ts",
+    "views": "tsx scripts/fetch-views.ts",
+    "onthisday": "tsx scripts/fetch-onthisday.ts",
+    "build-data": "tsx scripts/build-data.ts && tsx scripts/build-days.ts",
+    "data": "npm run fetch && npm run text && npm run images && npm run views && npm run onthisday && npm run build-data",
     "preview": "vite preview",
-    "vectors": "tsx scripts/build-vectors.ts",
-    "data": "npm run wiki && npm run vectors && npm run game",
-    "try": "tsx scripts/try.ts",
-    "wiki": "tsx scripts/wiki.ts",
-    "eval": "tsx scripts/eval.ts",
-    "game": "tsx scripts/gen-game.ts",
-    "icons": "tsx scripts/icons.ts",
-    "kg": "tsx scripts/kg.ts",
-    "audit": "tsx scripts/audit.ts",
-    "apply-review": "tsx scripts/apply-review.ts",
-    "ai:models": "tsx scripts/ai/models.ts",
-    "ai:attributes": "tsx scripts/ai-attributes.ts",
-    "ai:pairs": "tsx scripts/ai-pairs.ts",
-    "ai:newcards": "tsx scripts/ai-newcards.ts",
-    "data:new": "npm run icons && npm run wiki && npm run kg && npm run vectors && npm run game"
+    "upload-images": "tsx scripts/upload-images.ts",
+    "deploy": "npm run build && wrangler pages deploy"
   },
   "devDependencies": {
-    "@huggingface/transformers": "^3.5.1",
-    "@iconify-json/game-icons": "^1.2.4",
+    "@aws-sdk/client-s3": "^3.1193.0",
     "@types/node": "^26.6.12",
     "tsx": "^4.19.4",
     "typescript": "^5.8.3",
-    "vite": "^6.3.5"
+    "vite": "^6.3.5",
+    "wrangler": "^4.172.1"
   }
 }

@@ -1,5 +1,8 @@
 node_modules
 dist
 .cache
+media
 .env
 .env.*
+!.env.example
+.wrangler

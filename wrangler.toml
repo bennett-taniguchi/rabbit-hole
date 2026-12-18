@@ -1,0 +1,4 @@
+# Cloudflare Pages project for the site. Pictures are served separately from an R2 bucket.
+name = "rabbit-hole"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"

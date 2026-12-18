@@ -1,80 +1,95 @@
-# Concept Forge
+# Rabbit Hole
 
-Combine 2–4 cards to forge new ones.
+A trivia show built from Wikipedia, Wikidata and Wikimedia Commons: 16 categories and about
+20,000 entries, from animals and dinosaurs to novels and space missions.
 
-- **Theme Rush**: two minutes to make as many cards as possible that fit a theme. Rarer cards score more; the score maps to a tier from Cardboard to Expert.
-- **Gauntlet**: a chain of objectives ("make 3 that are red"); each clear adds time and raises the count.
-- **Riddles**: a hidden card described by clues. Limited forges, and a combination that makes nothing still costs one. Includes a daily riddle.
-- **Free Play**: sandbox.
+## Playing
 
-## How combining works
+- **Games:** Picture Reveal, Hidden Connections, Around the World, Match Up, Sort It, What Year?
+  and Odd One Out. Each has a Hint button, which costs points, and a skip for when you have no idea.
+- **Daily Show:** six rounds built from today's date in history (events, birthdays and deaths).
+  It's the same for everyone and ignores filters.
+- **Quick Show:** six rounds mixed across your categories.
+- **Categories:** six rounds from one category.
+- **Filters** (sidebar): a year range (type `500 BC` or `-500` for BC), difficulty and categories.
+  Difficulty is the quarter of its category an entry falls in by Wikipedia page views; Easy is
+  the most viewed.
+- **More games:** harder games at the bottom of the home page (Hot or Cold, Top Ten,
+  Don't Match, Higher or Lower, Timeline, Real or Fake).
 
-`src/engine/forge.ts`, in order:
+## How questions are made
 
-1. **Recipes**: hand-authored in `data/overrides.ts`.
-2. **Knowledge graph** (`src/engine/logic.ts`): the result must be justified by *every* input, either by a direct relation (*ketchup — made of → tomato*) or a specific shared fact (*both are condiments*). Facts shared by many cards or vague ones don't count, and a fact all inputs already share doesn't count. Cards from one set (all Pokémon) can only produce another card from that set through direct relations, which is what stops spamming combos.
-3. **Word vectors**: only as a strict fallback (score ≥ 0.55), never "more of the same set".
+Nothing is labeled by hand or by a model. Everything comes from structured data:
 
-Every result shows its reasons on screen.
+- members and popularity come from Wikidata queries (`scripts/categories.ts`);
+- answers come from labels, aliases and Wikipedia redirects;
+- groups come from shared property values (same country, same author, same decade);
+- numbers, dates and coordinates come from typed statements (`src/props.ts`);
+- clues are article sentences with the answer's names blanked out;
+- the Daily Show uses Wikipedia's "On this day" lists.
 
-## Run
+## Running it
 
 ```sh
 npm install
+npm run images   # download the pictures (about 1.3 GB, not in the repo)
 npm run dev
 ```
 
-## Data pipeline (offline, no rate-limited APIs in the hot path)
+The generated game data (`public/data/`) is in the repo, so that's all you need to play.
+Pictures go in `media/img/` (git-ignored), which the dev server serves at `/img/`.
+
+## Rebuilding the data
+
+`npm run data` runs every step. Each step caches what it downloads, so reruns only fetch what's new.
+
+| Step | Writes |
+| --- | --- |
+| `npm run fetch [-- cats…]` | `data/raw/*.json`, `data/labels.json` |
+| `npm run text` | `.cache/text/` (article text and redirects) |
+| `npm run images` | `data/credits.json`, `media/img/` (500px Commons thumbnails) |
+| `npm run views` | `.cache/views.json` (60-day page views, for difficulty) |
+| `npm run onthisday` | `.cache/onthisday/` (366 dates, with people ranked by page views) |
+| `npm run build-data` | `public/data/*.json`, `public/data/days/*.json` |
+
+To add or change a category, edit `scripts/categories.ts`. Each category has a few SPARQL
+membership queries and the properties that define its subcategories. The properties the game
+understands, with their units and fact sentences, are listed in `src/props.ts`.
+
+## Deploying to Cloudflare
+
+The site is static: Cloudflare Pages serves the app and `public/data/`, and an R2 bucket serves
+the pictures (16,000+ files, too many to bundle with the site). Free tiers cover both.
+
+One-time setup on Cloudflare:
+
+1. **R2 bucket:** R2 > Create bucket, named `rabbit-hole-img`. (Turning on R2 asks for a payment
+   method even on the free tier.)
+2. **Make it public:** the bucket's Settings > Public access. Either connect a custom domain (it
+   must be on Cloudflare), or turn on the `r2.dev` address, which is rate-limited but fine to start.
+3. **API token for uploads:** R2 > Manage API tokens > Create API token, with "Object Read & Write"
+   on that bucket. Note the access key ID, the secret, and your account ID from the R2 overview page.
+4. Copy `.env.example` to `.env` and fill it in: `VITE_IMG_BASE` is the public address from step 2,
+   with a trailing slash.
+
+Then, from this folder:
 
 ```sh
-npm run wiki      # Wikipedia intro text per card (cached; only used to sharpen word vectors)
-npm run kg        # knowledge graph: ConceptNet dump + Wikidata facts → data/kg.json
-npm run icons     # game-icons.net icon per card → public/data/icons.json (add -- --report to review)
-npm run vectors   # embeddings + exports cards.json, vectors.bin, kg.json for the browser
-npm run game      # rarity, Theme Rush decks + calibrated tiers, Gauntlet deck, riddles → game.json
-npm run try -- "ketchup+yellow" "pikachu+squirtle"   # see results and reasons
-npm run eval      # vector scoring vs. the hand-written recipes
+npm run upload-images                                   # pictures → R2 (reruns send only new ones)
+npx wrangler login                                      # once, opens the browser
+npx wrangler pages project create rabbit-hole --production-branch main   # once
+npm run deploy                                          # build and publish
 ```
 
-`npm run kg` needs the ConceptNet dump (498 MB, one download from S3, no rate limit):
+The site is then at `https://rabbit-hole.pages.dev` (a custom domain can be added under the Pages
+project's Custom domains). Rerun `npm run deploy` to publish changes.
 
-```sh
-curl -o .cache/kg/conceptnet.csv.gz https://s3.amazonaws.com/conceptnet/downloads/2019/edges/conceptnet-assertions-5.7.0.csv.gz
-```
-
-It's streamed once and the filtered edges are cached in `.cache/kg/`.
-
-### Review loop (cheap model reviewers)
-
-1. `npm run audit` writes `.cache/review/batch-N.json` (compact) and `cards.txt`. Each batch holds:
-   - non-recipe results from pairs inside real starting decks,
-   - fizzles from those pairs,
-   - cards nothing can make.
-2. Give each batch to a small model (we used Haiku subagents in Claude Code, ~130 items ≈ 55k tokens each). Each one writes `.cache/review/out-N.json` in the schema the batch prompt describes.
-3. `npm run apply-review` validates every name and merges the answers into `data/reviewed.json`:
-   - bad results get the reviewer's better result, or are blocked so they fizzle;
-   - unreachable cards get recipes.
-
-   Hand-written `data/overrides.ts` always wins, and a recipe always beats a block.
-4. `npm run vectors && npm run game` to rebuild.
-
-`npx tsx scripts/bridges.ts` lists ConceptNet concepts that link many cards (candidates for new cards).
-
-| File | What to edit |
-|---|---|
-| `data/cards.ts` | Cards and their descriptions. |
-| `data/overrides.ts` | Recipes that always win. |
-| `data/themes.ts` | Themes (also used as Gauntlet objectives). |
-| `data/icon-map.ts` | Card → icon overrides. |
-| `data/wiki-titles.ts` | Card → Wikipedia/Wikidata article fixes. |
-| `src/engine/logic.ts` | `LOGIC` knobs (minimum link, fact specificity, hub penalty). |
-| `src/engine/forge.ts` | `FORGE.vectorFallback`. |
-| `src/game.ts` | `GAUNTLET` timing, riddle clue pacing. |
+To deploy on every push instead, connect the GitHub repo under Workers & Pages > Create >
+Pages > Connect to Git, with build command `npm run build`, output directory `dist`, and an
+environment variable `VITE_IMG_BASE`. Pictures still go up with `npm run upload-images`.
 
 ## Licenses
 
-Icons: game-icons.net (CC BY 3.0). Relations: ConceptNet 5.7 (CC BY-SA 4.0). Facts: Wikidata (CC0). Article text: Wikipedia (CC BY-SA 4.0). See the in-game Credits screen.
-
-## Controls
-
-Drag (or click) cards onto the altar · click an altar card to remove it · hover a deck card for a big preview · **Space** forge · **/** filter (Enter adds the first match) · **Backspace** pop last · **Esc** clear altar · **M** menu
+- Wikidata: CC0.
+- Wikipedia text (clues and "On this day"): CC BY-SA 4.0.
+- Commons images: each picture links to its source, which names the author and license.
