@@ -26,7 +26,7 @@ export interface CategoryDef {
   cards: [string, string, string][];
 }
 
-export const CATEGORIES: CategoryDef[] = [
+export const ALL_CATEGORIES: CategoryDef[] = [
   // ───────────── modifiers ─────────────
   {
     id: 'color', label: 'Colors', kind: 'modifier', color: '#e8556d',
@@ -578,4 +578,12 @@ export const CATEGORIES: CategoryDef[] = [
 ];
 
 // Merge AI-generated cards into their categories (hand-written cards come first).
-for (const g of generatedCards as GeneratedCard[]) CATEGORIES.find((c) => c.id === g.category)?.cards.push([g.name, g.emoji, g.desc]);
+for (const g of generatedCards as GeneratedCard[]) ALL_CATEGORIES.find((c) => c.id === g.category)?.cards.push([g.name, g.emoji, g.desc]);
+
+/**
+ * Shelved categories stay authored but are left out of the game and every build script.
+ * Franchise cards made too many pairs collapse onto the same in-series answer, so the game
+ * runs on generic concepts and nouns. Remove an id here (then npm run data) to bring it back.
+ */
+export const SHELVED = new Set(['naruto', 'pokemon', 'mario', 'games', 'starwars', 'marvel', 'potter', 'movie']);
+export const CATEGORIES = ALL_CATEGORIES.filter((c) => !SHELVED.has(c.id));

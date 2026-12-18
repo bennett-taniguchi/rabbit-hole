@@ -10,6 +10,7 @@ import { loadCombiner } from './load';
 import { slug } from '../src/engine/slug';
 import { FREE_PLAY_START, RARITY_POINTS, SECONDS_PER_ATTEMPT, THEME_SECONDS } from '../src/engine/decks';
 import { THEMES } from '../data/themes';
+import { ALL_CATEGORIES, SHELVED } from '../data/cards';
 import type { GameData, Rarity, Riddle, Theme } from '../src/engine/types';
 
 const { bundle, combiner, forge, logic } = loadCombiner();
@@ -218,15 +219,20 @@ const percentile = (xs: number[], p: number) => xs[Math.min(xs.length - 1, Math.
 const DECK_SIZE = 12;
 const themes: Theme[] = [];
 const memberSets: Set<number>[] = [];
+const shelvedIds = new Set(ALL_CATEGORIES.filter((c) => SHELVED.has(c.id)).flatMap((c) => c.cards.map(([n]) => slug(n))));
+const MIN_THEME_MEMBERS = 6;
 for (const def of THEMES) {
   const members = new Set(
     def.members.map(slug).flatMap((id) => {
       if (idx.has(id)) return [idx.get(id)!];
-      console.warn(`  theme ${def.id}: unknown member "${id}"`);
+      if (!shelvedIds.has(id)) console.warn(`  theme ${def.id}: unknown member "${id}"`);
       return [];
     }),
   );
-  memberSets.push(members);
+  if (members.size < MIN_THEME_MEMBERS) {
+    console.log(`  theme ${def.id}: shelved (${members.size} members left)`);
+    continue;
+  }
   const deck = greedyDeck(DECK_SIZE, (d) => {
     let v = 0;
     for (const [card, hop] of reachHops(d, d.length > 2 ? 2 : 1, CONFIDENT)) if (members.has(card)) v += points(card) * (hop === 1 ? 1 : 0.6);
@@ -242,6 +248,12 @@ for (const def of THEMES) {
   const scores = Array.from({ length: 400 }, (_, i) => simulate(deck, members, relevance, i + 1)).sort((a, b) => a - b);
   const reach2 = reachHops(deck, 2);
   const reach3 = reachHops(deck, 3);
+  const reachable = [...members].filter((m) => reach3.has(m)).length;
+  if (reachable < MIN_THEME_MEMBERS) {
+    console.log(`  theme ${def.id}: shelved (only ${reachable} members reachable)`);
+    continue;
+  }
+  memberSets.push(members);
   const raw = [1, percentile(scores, 0.2), percentile(scores, 0.4), percentile(scores, 0.6), percentile(scores, 0.8), percentile(scores, 0.95), Math.ceil(scores[scores.length - 1] * 1.15)];
   const thresholds: number[] = [];
   for (const t of raw) thresholds.push(Math.max(t, (thresholds.at(-1) ?? 0) + 1));

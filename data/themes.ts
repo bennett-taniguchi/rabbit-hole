@@ -44,6 +44,7 @@ export const THEMES: ThemeDef[] = [
       'Evil', 'Bowser', 'Ganon', 'Wario', 'Darth Vader', 'Thanos', 'Voldemort', 'Itachi', 'Dementor', 'Stormtrooper',
       'Death Star', 'Goomba', 'Boo', 'Creeper', 'Meowth', 'The Terminator', 'Jaws', 'Zombie', 'Gremlins', 'Chain Chomp',
       'Mewtwo', 'Gengar', 'Nine-Tailed Fox', 'Koopa Shell', 'Poison', 'Darkness', 'Bomb', 'Pirate',
+      'Ghost', 'Snake', 'Spider', 'Shark', 'Dragon', 'Rat', 'Mask', 'Blood',
     ],
   },
   {
@@ -151,6 +152,7 @@ export const THEMES: ThemeDef[] = [
       'Darth Vader', 'Luke Skywalker', 'Yoda', 'Grogu', 'Lightsaber', 'Death Star', 'Stormtrooper', 'The Force',
       'Chewbacca', 'R2-D2', 'Millennium Falcon', 'Jedi', 'Space', 'Moon', 'Sun', 'Star', 'Alien', 'Rocket', 'E.T.',
       'Wall-E', 'Avatar', 'Master Chief', 'Samus', 'Among Us Crewmate', 'Thanos', 'Space Jam', 'Area 51', 'Rainbow Road',
+      'Northern Lights', 'Sky', 'Robot', 'Future', 'Sphere',
     ],
   },
   {
@@ -168,6 +170,7 @@ export const THEMES: ThemeDef[] = [
       'Dumbledore', 'Wizard', 'Magic', 'Wand', 'Doctor Strange', 'The Force', 'Dragon', 'Frozen', 'The Wizard of Oz',
       'Triforce', 'Princess Zelda', 'Master Sword', 'Super Star', 'Chaos Emerald', 'Infinity Gauntlet', 'Spirited Away',
       'Ghost', 'Castle', 'Princess',
+      'Owl', 'Book', 'Hat', 'Gem', 'Crown', 'Atlantis', 'Mushroom', 'Spiral',
     ],
   },
   {

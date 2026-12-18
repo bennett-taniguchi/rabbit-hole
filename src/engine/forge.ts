@@ -9,15 +9,22 @@ export type ForgeResult =
   | { kind: 'fizzle' };
 
 export const FORGE = {
+  /** step 2: knowledge-graph results (off: shared loose facts produced nonsense like Red + Line → Cookie) */
+  useLogic: false,
+  /** step 3: word-vector fallback */
+  useVectors: true,
   /** vector results are only accepted above this score, and never as "more of the same" */
-  vectorFallback: 0.55,
+  vectorFallback: 0.6,
+  /** ...and the result must be close to every input, not just one (stops Pig + Cookie → Bacon) */
+  vectorMinLink: 0.5,
 };
 
 /**
  * The combination rule every mode uses:
  *  1. hand-authored recipes
- *  2. the knowledge graph (every input must justify the result; shared facts don't count)
- *  3. word vectors, only when very confident and not just another card from the inputs' own set
+ *  2. the knowledge graph, when FORGE.useLogic (every input must justify the result)
+ *  3. word vectors, only when confident, close to every input, a noun, and not just another card
+ *     from the inputs' own set
  */
 export class Forge {
   private memo = new Map<string, ForgeResult>();
@@ -57,12 +64,16 @@ export class Forge {
     // or something from outside the set. This is what stops "spam combos".
     const sameSetOnly = this.sharedTopicSet(ids);
     const allowed = (id: string) => this.vectors.card(id).canResult && this.vectors.card(id).category !== sameSetOnly;
-    if (this.logic) {
+    if (this.logic && FORGE.useLogic) {
       const l = this.logic.combine(ids, (c) => c.canResult, (c) => c.category === sameSetOnly);
       if (l.kind === 'result') return { kind: 'result', id: l.id, via: 'logic', score: l.score, reasons: l.reasons };
     }
+    if (!FORGE.useVectors) return { kind: 'fizzle' };
     const v = this.vectors.combine(ids, { useOverrides: false });
-    if (v.kind === 'result' && v.score >= FORGE.vectorFallback && allowed(v.id)) {
+    // Adjective-like cards (Blue, Cold, Fire) are inputs, never a vector answer: Green + Brown → Blue.
+    const noun = (id: string) => !['color', 'shape', 'element', 'trait'].includes(this.vectors.card(id).category);
+    const linked = (id: string) => ids.every((i) => this.vectors.similarity(i, id) >= FORGE.vectorMinLink);
+    if (v.kind === 'result' && v.score >= FORGE.vectorFallback && allowed(v.id) && noun(v.id) && linked(v.id)) {
       return { kind: 'result', id: v.id, via: 'vector', score: v.score, reasons: [{ input: '', text: 'Closely associated' }] };
     }
     return { kind: 'fizzle' };
